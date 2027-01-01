@@ -1,0 +1,17 @@
+{
+  "simulation_only": true,
+  "hz": 50,
+  "exo_extra_mass_kg": 1.357563452,
+  "features": "hipR,hipL,velR,velL,appliedR,appliedL,accXYZ,gyroXYZ",
+  "labels_only": "4 foot forces,root xyz,root velocity xyz,activation squared mean",
+  "inputs_never_include": "time,mode,reference,root,contact,phase",
+  "source": {
+    "start_stop": "start_stop\\run\\best.pt",
+    "variable_speed": "variable_speed\\run\\best.pt",
+    "uphill": "uphill\\run\\best.pt",
+    "downhill": "downhill\\refined\\best.pt",
+    "stair_descent": "stair_descent\\refined\\best.pt",
+    "backward": "backward\\run\\best.pt",
+    "rough_terrain": "rough_terrain\\run\\best.pt"
+  }
+}

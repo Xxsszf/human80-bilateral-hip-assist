@@ -1,0 +1,212 @@
+23:40:40 starting GPU test 1024 available 3950 6357.0
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 11.25 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 2.38 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 4.70 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 4.76 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 4.55 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.93 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 2.84 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 2.40 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 2.46 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 4.53 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 2.41 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 2.31 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 2.28 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 3.64 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 4.66 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 4.55 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 5.95 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 2.53 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 2.80 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 4.12 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 2.13 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 5.33 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 2.20 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 2.45 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 2.44 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 2.44 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.94 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 2.18 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.92 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 2.06 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.92 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 4.22 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 2.28 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 2.69 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 2.57 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 2.11 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.85 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 2.30 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 4.44 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 2.22 ms  (cached)
+23:40:54 benchmark 1024 0 4.386848899986944 5681.0 53.75 2.0 {'steps': 16384, 'kl': 0.007756459526717663, 'reward': -0.0004799634334631264, 'active': 0.04315185546875, 'activation_gain': 3.4158943890361115e-05, 'mean_abs_torque': 0.014262791723012924, 'failed_assist': 0, 'failed_zero': 0}
+23:40:56 benchmark 1024 1 1.890161800009082 5678.0 62.66 96.0 {'steps': 32768, 'kl': 0.003863766323775053, 'reward': -0.013751954771578312, 'active': 0.86474609375, 'activation_gain': -0.00023657368728891015, 'mean_abs_torque': 0.29479750990867615, 'failed_assist': 0, 'failed_zero': 0}
+23:40:58 benchmark 1024 2 1.9418238000071142 5629.0 63.56 96.0 {'steps': 49152, 'kl': 0.002112677088007331, 'reward': -0.012994914315640926, 'active': 0.8961181640625, 'activation_gain': -0.00023030443117022514, 'mean_abs_torque': 0.3152550458908081, 'failed_assist': 0, 'failed_zero': 0}
+23:40:59 benchmark 1024 3 1.8677375999977812 5605.0 64.34 96.0 {'steps': 65536, 'kl': 0.002283925423398614, 'reward': -0.012865787371993065, 'active': 0.87939453125, 'activation_gain': -0.00045179633889347315, 'mean_abs_torque': 0.3177992105484009, 'failed_assist': 0, 'failed_zero': 0}
+23:41:01 benchmark 1024 4 1.9004635000019334 5585.0 64.97 97.0 {'steps': 81920, 'kl': 0.0006732839974574745, 'reward': -0.02077011577785015, 'active': 0.86907958984375, 'activation_gain': -0.0007123142131604254, 'mean_abs_torque': 0.3200683891773224, 'failed_assist': 4, 'failed_zero': 4}
+23:41:03 measured {'worlds': 1024, 'pairs': 512, 'pair_steps_per_s': 8621, 'free_mib': 5585.0, 'peak_c': 64.97, 'samples': [1.9418238000071142, 1.8677375999977812, 1.9004635000019334], 'zero_difference': 2.2277235984802246e-06, 'usable': True}
+23:41:07 starting GPU test 2048 available 2945 5582.0
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.71 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.57 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 4.00 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 3.48 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 2.18 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.25 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 1.43 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 2.04 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 2.02 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.59 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.50 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.33 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 1.34 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 2.21 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.00 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.49 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 4.17 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.23 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.23 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 2.92 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.14 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 2.88 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 1.20 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.32 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.14 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.33 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.24 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.76 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.25 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.22 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.14 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 4.80 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.38 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.79 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.36 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.15 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.17 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.29 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 4.21 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.65 ms  (cached)
+23:41:19 benchmark 2048 0 3.8520856000104686 5289.0 58.97 3.0 {'steps': 32768, 'kl': 0.010494761168956757, 'reward': -0.0004956419579684734, 'active': 0.043212890625, 'activation_gain': 2.4965698685264215e-05, 'mean_abs_torque': 0.014002852141857147, 'failed_assist': 0, 'failed_zero': 0}
+23:41:22 benchmark 2048 1 2.919056200000341 5305.0 68.91 98.0 {'steps': 65536, 'kl': 0.004065176472067833, 'reward': -0.014403453096747398, 'active': 0.85540771484375, 'activation_gain': -0.0003921540919691324, 'mean_abs_torque': 0.2942342460155487, 'failed_assist': 0, 'failed_zero': 0}
+23:41:25 benchmark 2048 2 2.948343999989447 5289.0 69.41 98.0 {'steps': 98304, 'kl': 0.003948131576180458, 'reward': -0.013622211292386055, 'active': 0.877960205078125, 'activation_gain': -0.0001987317664315924, 'mean_abs_torque': 0.308102548122406, 'failed_assist': 0, 'failed_zero': 0}
+23:41:28 benchmark 2048 3 2.8894848999916576 5305.0 70.03 98.0 {'steps': 131072, 'kl': 0.0037145947571843863, 'reward': -0.01315092109143734, 'active': 0.864349365234375, 'activation_gain': -0.00015640821948181838, 'mean_abs_torque': 0.3080795109272003, 'failed_assist': 0, 'failed_zero': 0}
+23:41:31 benchmark 2048 4 2.8903229999996256 5306.0 69.62 84.0 {'steps': 163840, 'kl': 0.002799232490360737, 'reward': -0.023363567888736725, 'active': 0.854156494140625, 'activation_gain': -0.0007396469009108841, 'mean_abs_torque': 0.3058904707431793, 'failed_assist': 12, 'failed_zero': 11}
+23:41:32 measured {'worlds': 2048, 'pairs': 1024, 'pair_steps_per_s': 11337, 'free_mib': 5289.0, 'peak_c': 70.03, 'samples': [2.948343999989447, 2.8894848999916576, 2.8903229999996256], 'zero_difference': 4.455447196960449e-06, 'usable': True}
+23:41:36 starting GPU test 4096 available 3811 6329.0
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.51 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.27 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 3.05 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 3.00 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 2.03 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.18 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 1.50 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 1.70 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 1.67 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.85 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.60 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.32 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 1.21 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 2.43 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.15 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.37 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 3.84 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.15 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.22 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 2.67 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.10 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 2.73 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 1.18 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.32 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.18 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.76 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.81 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.44 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.53 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.17 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.09 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 4.61 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.54 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.67 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.21 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.12 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.00 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.18 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 3.46 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.31 ms  (cached)
+23:41:51 benchmark 4096 0 6.1390587000059895 4705.0 56.69 2.0 {'steps': 65536, 'kl': 0.010610507801175117, 'reward': -0.0006297089275904, 'active': 0.04266357421875, 'activation_gain': -6.56248266750481e-06, 'mean_abs_torque': 0.01406945288181305, 'failed_assist': 0, 'failed_zero': 0}
+23:41:56 benchmark 4096 1 5.359511400005431 4681.0 67.34 99.0 {'steps': 131072, 'kl': 0.004142829217016697, 'reward': -0.013906573876738548, 'active': 0.854400634765625, 'activation_gain': -0.00028660966199822724, 'mean_abs_torque': 0.292068213224411, 'failed_assist': 0, 'failed_zero': 0}
+23:42:02 benchmark 4096 2 5.406139600003371 4699.0 63.72 58.0 {'steps': 196608, 'kl': 0.004359575919806957, 'reward': -0.013551538810133934, 'active': 0.8817901611328125, 'activation_gain': -0.00024628685787320137, 'mean_abs_torque': 0.3110719919204712, 'failed_assist': 0, 'failed_zero': 0}
+23:42:07 benchmark 4096 3 5.357373500009999 4698.0 61.94 17.0 {'steps': 262144, 'kl': 0.004206190817058086, 'reward': -0.01399340108036995, 'active': 0.8746795654296875, 'activation_gain': -0.0002860893146134913, 'mean_abs_torque': 0.3127962648868561, 'failed_assist': 0, 'failed_zero': 0}
+23:42:12 benchmark 4096 4 5.340074399995501 4681.0 60.31 12.0 {'steps': 327680, 'kl': 0.002613625954836607, 'reward': -0.021340012550354004, 'active': 0.859619140625, 'activation_gain': -0.0006172629655338824, 'mean_abs_torque': 0.3112148344516754, 'failed_assist': 17, 'failed_zero': 15}
+23:42:14 measured {'worlds': 4096, 'pairs': 2048, 'pair_steps_per_s': 12233, 'free_mib': 4681.0, 'peak_c': 67.34, 'samples': [5.406139600003371, 5.357373500009999, 5.340074399995501], 'zero_difference': 2.8926879167556763e-06, 'usable': True}
+23:42:18 starting GPU test 6144 available 3836 6338.0
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.81 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.85 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 7.49 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 4.76 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 1.84 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.14 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 1.42 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 1.20 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 1.21 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.34 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.46 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.79 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 1.76 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 2.71 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.13 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.55 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 3.73 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.60 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.63 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 3.13 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.50 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 3.93 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 2.04 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.37 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.12 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.18 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.08 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.02 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.01 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.10 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.10 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 3.03 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.84 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.59 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.36 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.37 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.07 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.26 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 3.39 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.80 ms  (cached)
+23:42:27 probe exit 1
+23:42:27 RECOMMENDED 4096

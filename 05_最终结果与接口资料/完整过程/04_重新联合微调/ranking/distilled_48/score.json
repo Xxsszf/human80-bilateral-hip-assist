@@ -1,0 +1,376 @@
+{
+  "name": "distilled_48",
+  "source": "D:\\MyoSuite\\work\\motion_lab\\hip_stability_20270101\\unified_focus_20270101\\joint\\distilled_48.pt",
+  "rank": [
+    1,
+    0,
+    1,
+    0,
+    6,
+    27,
+    -1.6586,
+    100,
+    104,
+    14.504208
+  ],
+  "pressure": {
+    "passive": 48,
+    "n": 48,
+    "switch": 21,
+    "coast": 21,
+    "settled": 42,
+    "latest": 0.1
+  },
+  "focus": {
+    "stair_descent": {
+      "case": [
+        3,
+        -0.001503974786623655,
+        -0.0168228922894495
+      ],
+      "zero": {
+        "start_index": 3,
+        "duration_s": 9.33,
+        "progress": 1.0,
+        "last_position_m": 3.046,
+        "final_error_m": 0.0357,
+        "path_rmse_m": 0.0294,
+        "touched": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "steps_down": 5
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.07241863914508127,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 467
+      },
+      "assisted": {
+        "start_index": 3,
+        "duration_s": 9.33,
+        "progress": 1.0,
+        "last_position_m": 3.139,
+        "final_error_m": 0.1245,
+        "path_rmse_m": 0.0341,
+        "touched": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "steps_down": 5
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.07038897244216051,
+        "rms": 1.209304494998457,
+        "peak": 2.644767999649048,
+        "gate_zero": 48,
+        "frames": 467
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": false,
+        "effort_change_pct": -2.8026855059435585,
+        "active": true,
+        "improved": false
+      }
+    },
+    "backward": {
+      "case": [
+        89,
+        -0.011259691212134007,
+        -0.0024091304297422095
+      ],
+      "zero": {
+        "start_index": 89,
+        "duration_s": 7.91,
+        "progress": 1.0,
+        "last_position_m": -2.951,
+        "final_error_m": 0.0831,
+        "path_rmse_m": 0.0293,
+        "touched": [
+          0
+        ],
+        "checks": {
+          "backward_fraction": 1.0
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06349272005461337,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 396
+      },
+      "assisted": {
+        "start_index": 89,
+        "duration_s": 7.91,
+        "progress": 1.0,
+        "last_position_m": -3.15,
+        "final_error_m": 0.293,
+        "path_rmse_m": 0.044,
+        "touched": [
+          0
+        ],
+        "checks": {
+          "backward_fraction": 1.0
+        },
+        "success": false,
+        "outcome": "missed_finish",
+        "activation": 0.06263863365529226,
+        "rms": 1.023522522924471,
+        "peak": 1.9265639781951904,
+        "gate_zero": 54,
+        "frames": 396
+      },
+      "paired": {
+        "complete": false,
+        "tracking_ok": false,
+        "effort_change_pct": null,
+        "active": true,
+        "improved": false
+      }
+    }
+  },
+  "validation": {
+    "stair_descent": {
+      "clean": {
+        "trials": 8,
+        "zero_success": 7,
+        "assisted_success": 8,
+        "both_complete": 7,
+        "gait_ok": 6,
+        "improved": 6,
+        "active": 7,
+        "mean_effort_change_pct": -1.4080344920645742,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.2176075610022303,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      },
+      "delay": {
+        "trials": 8,
+        "zero_success": 7,
+        "assisted_success": 8,
+        "both_complete": 7,
+        "gait_ok": 7,
+        "improved": 7,
+        "active": 7,
+        "mean_effort_change_pct": -1.4951327579150424,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.1558760623130153,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      }
+    },
+    "rough_terrain": {
+      "clean": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 8,
+        "improved": 8,
+        "active": 8,
+        "mean_effort_change_pct": -1.737036184775348,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.3111463136371329,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      },
+      "delay": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 8,
+        "improved": 8,
+        "active": 8,
+        "mean_effort_change_pct": -1.6707464795257199,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.2847211086074144,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      }
+    },
+    "start_stop": {
+      "clean": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 7,
+        "improved": 6,
+        "active": 8,
+        "mean_effort_change_pct": -0.3296036323866658,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 0.9615379237725601,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      },
+      "delay": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 7,
+        "improved": 3,
+        "active": 8,
+        "mean_effort_change_pct": 0.12168494312444905,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 0.9078602035631461,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      }
+    },
+    "variable_speed": {
+      "clean": {
+        "trials": 8,
+        "zero_success": 6,
+        "assisted_success": 5,
+        "both_complete": 5,
+        "gait_ok": 5,
+        "improved": 5,
+        "active": 6,
+        "mean_effort_change_pct": -0.9607496053905628,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.096029116689823,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      },
+      "delay": {
+        "trials": 8,
+        "zero_success": 6,
+        "assisted_success": 6,
+        "both_complete": 6,
+        "gait_ok": 6,
+        "improved": 6,
+        "active": 6,
+        "mean_effort_change_pct": -0.6805970818280124,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.073209991292583,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      }
+    },
+    "backward": {
+      "clean": {
+        "trials": 8,
+        "zero_success": 7,
+        "assisted_success": 7,
+        "both_complete": 7,
+        "gait_ok": 7,
+        "improved": 5,
+        "active": 7,
+        "mean_effort_change_pct": -1.1000955955252714,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 0.9295299516788473,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      },
+      "delay": {
+        "trials": 8,
+        "zero_success": 7,
+        "assisted_success": 7,
+        "both_complete": 7,
+        "gait_ok": 7,
+        "improved": 5,
+        "active": 7,
+        "mean_effort_change_pct": -1.0427342473706072,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 0.9024728346376885,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      }
+    },
+    "uphill": {
+      "clean": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 8,
+        "improved": 8,
+        "active": 8,
+        "mean_effort_change_pct": -1.2532854326815723,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.2080292481191228,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      },
+      "delay": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 8,
+        "improved": 8,
+        "active": 8,
+        "mean_effort_change_pct": -1.171801272365025,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.1451659897353754,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      }
+    },
+    "downhill": {
+      "clean": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 8,
+        "improved": 8,
+        "active": 8,
+        "mean_effort_change_pct": -0.9123780482024793,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.5123891369109184,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      },
+      "delay": {
+        "trials": 8,
+        "zero_success": 8,
+        "assisted_success": 8,
+        "both_complete": 8,
+        "gait_ok": 8,
+        "improved": 8,
+        "active": 8,
+        "mean_effort_change_pct": -0.8636985010514173,
+        "deployable": false,
+        "std_success": true,
+        "torque_rms_mean": 1.501991190493063,
+        "numerical_instability": 0,
+        "zero_numerical_instability": 0
+      }
+    }
+  }
+}

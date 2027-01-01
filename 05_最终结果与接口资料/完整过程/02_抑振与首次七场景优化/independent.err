@@ -1,0 +1,54 @@
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 8.0740.
+
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\independent.py", line 80, in <module>
+    else:evaluate(sys.argv[1])
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\independent.py", line 22, in evaluate
+    d=s.measure(e,m,g,'test')
+      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\walk.py", line 28, in measure
+    rows.append(assess_pair(e,c,sensor,m,z,noisy=noise))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\hip_controller.py", line 112, in assess_pair
+    r,_,_=simulate(e,case,sensor,actor,noisy)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\hip_controller.py", line 97, in simulate
+    if e.step(cmd):break
+       ^^^^^^^^^^^
+  File "D:\MyoSuite\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\mounted.py", line 102, in step
+    raise FloatingPointError('physics')
+FloatingPointError: physics
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 8.0740.
+
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\independent.py", line 80, in <module>
+    else:evaluate(sys.argv[1])
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\independent.py", line 22, in evaluate
+    d=s.measure(e,m,g,'test')
+      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\walk.py", line 28, in measure
+    rows.append(assess_pair(e,c,sensor,m,z,noisy=noise))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\hip_controller.py", line 112, in assess_pair
+    r,_,_=simulate(e,case,sensor,actor,noisy)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\hip_controller.py", line 97, in simulate
+    if e.step(cmd):break
+       ^^^^^^^^^^^
+  File "D:\MyoSuite\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\mounted.py", line 102, in step
+    raise FloatingPointError('physics')
+FloatingPointError: physics

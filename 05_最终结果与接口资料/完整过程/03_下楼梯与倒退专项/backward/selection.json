@@ -1,0 +1,54 @@
+{
+  "rank": [
+    0,
+    7,
+    14,
+    14,
+    -0.0214286,
+    10
+  ],
+  "name": "gpu_16",
+  "validation": {
+    "clean": {
+      "trials": 8,
+      "zero_success": 7,
+      "assisted_success": 7,
+      "both_complete": 7,
+      "gait_ok": 7,
+      "improved": 5,
+      "active": 7,
+      "mean_effort_change_pct": -1.7773335066599614,
+      "deployable": false,
+      "std_success": true,
+      "torque_rms_mean": 0.9393832623850922,
+      "numerical_instability": 0,
+      "zero_numerical_instability": 0,
+      "mean_path_penalty": 0.009300000000000001
+    },
+    "delay": {
+      "trials": 8,
+      "zero_success": 7,
+      "assisted_success": 7,
+      "both_complete": 7,
+      "gait_ok": 7,
+      "improved": 5,
+      "active": 7,
+      "mean_effort_change_pct": -1.0206854223785198,
+      "deployable": false,
+      "std_success": true,
+      "torque_rms_mean": 0.8919022483481003,
+      "numerical_instability": 0,
+      "zero_numerical_instability": 0,
+      "mean_path_penalty": 0.012128571428571428
+    }
+  },
+  "pressure": {
+    "passive": 48,
+    "n": 48,
+    "switch": 21,
+    "coast": 21,
+    "settled": 42,
+    "latest": 0.12
+  },
+  "recorded": true
+}

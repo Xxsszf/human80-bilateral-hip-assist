@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\paired_gpu.py", line 193, in <module>
+    with exclusive():probe(int(sys.argv[1]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\paired_gpu.py", line 178, in probe
+    if diff>1e-4:raise RuntimeError(f'pair mismatch {diff}')
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: pair mismatch 0.00011263042688369751

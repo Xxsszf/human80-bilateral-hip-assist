@@ -1,0 +1,23 @@
+09:19:30 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -1.2502457786511443, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1277699553905751}
+09:19:40 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -0.816085546102179, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.121024149682638}
+09:20:21 stair snapshot test {'trials': 32, 'zero_success': 31, 'assisted_success': 32, 'both_complete': 31, 'gait_ok': 25, 'improved': 22, 'active': 31, 'mean_effort_change_pct': -0.9097878988048616, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1321177529780195}
+09:20:26 CASE stairs_snapshot 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+09:20:28 PASSIVE stairs_snapshot 12 12 0 0.0
+09:20:34 PASSIVE stairs_snapshot 24 12 12 0.0
+09:20:41 PASSIVE stairs_snapshot 36 12 24 0.0
+09:20:48 PASSIVE stairs_snapshot 48 12 36 0.0
+09:20:49 TRANSITION stairs_snapshot stair_descent 3 3 3 0.1
+09:20:51 TRANSITION stairs_snapshot rough_terrain 6 6 6 0.1
+09:20:53 TRANSITION stairs_snapshot start_stop 9 9 9 0.1
+09:20:55 TRANSITION stairs_snapshot variable_speed 12 12 12 0.1
+09:20:57 TRANSITION stairs_snapshot backward 15 15 15 0.1
+09:20:59 TRANSITION stairs_snapshot uphill 18 18 18 0.1
+09:21:01 TRANSITION stairs_snapshot downhill 21 21 21 0.1
+09:21:02 TRANSITION stairs_snapshot stair_descent 3 3 3 0.12
+09:21:04 TRANSITION stairs_snapshot rough_terrain 6 6 6 0.12
+09:21:06 TRANSITION stairs_snapshot start_stop 9 9 9 0.12
+09:21:08 TRANSITION stairs_snapshot variable_speed 12 12 12 0.12
+09:21:10 TRANSITION stairs_snapshot backward 15 15 15 0.12
+09:21:12 TRANSITION stairs_snapshot uphill 18 18 18 0.12
+09:21:13 TRANSITION stairs_snapshot downhill 21 21 21 0.12
+09:21:13 STABILITY stairs_snapshot {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.12}

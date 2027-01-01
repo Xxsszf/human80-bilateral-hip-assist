@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\learn.py", line 69, in <module>
+    with exclusive():train(sys.argv[1],int(sys.argv[2]),int(sys.argv[3]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\learn.py", line 31, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\learn.py", line 23, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0002835690975189209

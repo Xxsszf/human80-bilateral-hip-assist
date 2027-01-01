@@ -1,0 +1,44 @@
+14:57:54 PHASE waiting for candidate comparison {}
+15:07:04 PHASE full held-out and perturbation tests {'candidate': 'blend_joint_4_0.82'}
+15:07:10 CASE unified_focus_20270101_blend_verified/final 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+15:07:12 PASSIVE unified_focus_20270101_blend_verified/final 12 12 0 0.0
+15:07:21 PASSIVE unified_focus_20270101_blend_verified/final 24 12 12 0.0
+15:07:30 PASSIVE unified_focus_20270101_blend_verified/final 36 12 24 0.0
+15:07:38 PASSIVE unified_focus_20270101_blend_verified/final 48 12 36 0.0
+15:07:47 PASSIVE unified_focus_20270101_blend_verified/final 60 12 48 0.0
+15:07:55 PASSIVE unified_focus_20270101_blend_verified/final 72 12 60 0.0
+15:08:03 PASSIVE unified_focus_20270101_blend_verified/final 84 12 72 0.0
+15:08:07 PASSIVE unified_focus_20270101_blend_verified/final 92 12 80 0.0
+15:08:09 TRANSITION unified_focus_20270101_blend_verified/final stair_descent 3 3 3 0.1
+15:08:12 TRANSITION unified_focus_20270101_blend_verified/final rough_terrain 6 6 6 0.1
+15:08:14 TRANSITION unified_focus_20270101_blend_verified/final start_stop 9 9 9 0.1
+15:08:16 TRANSITION unified_focus_20270101_blend_verified/final variable_speed 12 12 12 0.1
+15:08:18 TRANSITION unified_focus_20270101_blend_verified/final backward 15 15 15 0.1
+15:08:20 TRANSITION unified_focus_20270101_blend_verified/final uphill 18 18 18 0.1
+15:08:22 TRANSITION unified_focus_20270101_blend_verified/final downhill 21 21 21 0.1
+15:08:24 TRANSITION unified_focus_20270101_blend_verified/final stair_descent 3 3 3 0.1
+15:08:26 TRANSITION unified_focus_20270101_blend_verified/final rough_terrain 6 6 6 0.1
+15:08:28 TRANSITION unified_focus_20270101_blend_verified/final start_stop 9 9 9 0.1
+15:08:30 TRANSITION unified_focus_20270101_blend_verified/final variable_speed 12 12 12 0.1
+15:08:32 TRANSITION unified_focus_20270101_blend_verified/final backward 15 15 15 0.1
+15:08:34 TRANSITION unified_focus_20270101_blend_verified/final uphill 18 18 18 0.1
+15:08:36 TRANSITION unified_focus_20270101_blend_verified/final downhill 21 21 21 0.1
+15:08:36 STABILITY unified_focus_20270101_blend_verified/final {'passive': 92, 'n': 92, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+15:10:09 UNIFIED TEST DONE rough_terrain
+15:10:09 UNIFIED TEST DONE stair_descent
+15:10:18 UNIFIED TEST DONE start_stop
+15:11:36 UNIFIED TEST DONE backward
+15:11:40 UNIFIED TEST DONE variable_speed
+15:11:54 UNIFIED TEST DONE uphill
+15:13:15 UNIFIED TEST DONE downhill
+15:13:18 PHASE exporting replays {}
+REPLAY 3 {'file': '03_倒退行走_统一模型新旧对照.mp4', 'frames': 440, 'duration_s': 8.8, 'bytes': 6034457}
+REPLAY 1 {'file': '01_起步与停止_统一模型新旧对照.mp4', 'frames': 572, 'duration_s': 11.44, 'bytes': 7702853}
+REPLAY 2 {'file': '02_变速行走_统一模型新旧对照.mp4', 'frames': 584, 'duration_s': 11.68, 'bytes': 8692139}
+REPLAY 4 {'file': '04_下楼梯_统一模型新旧对照.mp4', 'frames': 468, 'duration_s': 9.36, 'bytes': 3547490}
+REPLAY 5 {'file': '05_上坡_统一模型新旧对照.mp4', 'frames': 525, 'duration_s': 10.5, 'bytes': 4241879}
+REPLAY 6 {'file': '06_下坡_统一模型新旧对照.mp4', 'frames': 525, 'duration_s': 10.5, 'bytes': 3811063}
+REPLAY 8 {'file': '08_下楼梯_难例_统一模型新旧对照.mp4', 'frames': 467, 'duration_s': 9.34, 'bytes': 3553310}
+REPLAY 9 {'file': '09_倒退行走_难例_统一模型新旧对照.mp4', 'frames': 396, 'duration_s': 7.92, 'bytes': 5697131}
+REPLAY 7 {'file': '07_崎岖地面_统一模型新旧对照.mp4', 'frames': 519, 'duration_s': 10.38, 'bytes': 4985627}
+15:14:24 PHASE complete {}

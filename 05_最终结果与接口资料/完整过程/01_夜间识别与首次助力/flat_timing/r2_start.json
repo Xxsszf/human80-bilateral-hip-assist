@@ -1,0 +1,681 @@
+{
+  "summary": {
+    "cases": 4,
+    "completed": 4,
+    "gait_pass": 0,
+    "timing_pass": 4,
+    "all_pass": 0,
+    "timing_score": 0.25517140479224143,
+    "activation_change_pct": 2.037465125323151,
+    "sides": {
+      "right": {
+        "peak_torque_nm": 4.818631291389465,
+        "positive_peak_nm": 3.047975718975067,
+        "negative_peak_nm": 4.818631291389465,
+        "target_rmse_nm": 2.315429759670014,
+        "flexion_coverage": 1.0,
+        "extension_coverage": 0.9944812751528382,
+        "positive_work_fraction": 0.9984644858472644,
+        "net_power_w": 2.5218409571374334
+      },
+      "left": {
+        "peak_torque_nm": 5.296918988227844,
+        "positive_peak_nm": 3.7651146054267883,
+        "negative_peak_nm": 5.296918988227844,
+        "target_rmse_nm": 2.787998336174815,
+        "flexion_coverage": 0.9957285974499089,
+        "extension_coverage": 0.9950873362445415,
+        "positive_work_fraction": 0.9994542304020987,
+        "net_power_w": 3.1831462197816704
+      }
+    }
+  },
+  "cases": [
+    {
+      "baseline": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.07431035420937164,
+        "mean_speed_m_s": 0.998485326663365,
+        "activation_integral_per_m": 0.07442308086558898,
+        "joint_rmse_deg": 5.207854504560837,
+        "pelvis_rmse_m": 0.05006609928597864,
+        "contact_error": 0.022210800438597578,
+        "max_torque_nm": 0.0,
+        "max_torque_rate_nm_s": 0.0,
+        "net_power_w": 0.0
+      },
+      "policy": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.07577409036863356,
+        "mean_speed_m_s": 1.0051714167045216,
+        "activation_integral_per_m": 0.07538424701436569,
+        "joint_rmse_deg": 5.467840879779709,
+        "pelvis_rmse_m": 0.09758227329944957,
+        "contact_error": 0.02848273026315687,
+        "max_torque_nm": 5.309979438781738,
+        "max_torque_rate_nm_s": 50.0,
+        "net_power_w": 5.790431236023029
+      },
+      "activation_change_pct": 1.9697607080943147,
+      "per_metre_change_pct": 1.2914893304573294,
+      "gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": true
+      },
+      "feasible": false,
+      "timing": {
+        "right": {
+          "peak_torque_nm": 4.804125785827637,
+          "positive_peak_nm": 3.0790605545043945,
+          "negative_peak_nm": 4.804125785827637,
+          "target_rmse_nm": 2.349002102878026,
+          "positive_work_fraction": 0.9984815946935054,
+          "net_power_w": 2.569876171531319,
+          "flexion_frames": 215,
+          "flexion_coverage": 1.0,
+          "extension_frames": 329,
+          "extension_coverage": 1.0,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        },
+        "left": {
+          "peak_torque_nm": 5.309979438781738,
+          "positive_peak_nm": 3.7560856342315674,
+          "negative_peak_nm": 5.309979438781738,
+          "target_rmse_nm": 2.7866096035655947,
+          "positive_work_fraction": 0.9995297908787948,
+          "net_power_w": 3.2205550644917103,
+          "flexion_frames": 244,
+          "flexion_coverage": 0.9918032786885246,
+          "extension_frames": 473,
+          "extension_coverage": 1.0,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        }
+      },
+      "timing_gates": {
+        "right": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        },
+        "left": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        }
+      },
+      "legacy_25nm_s_gait_gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": false
+      },
+      "timing_pass": true,
+      "timing_score": 0.25678058532218107,
+      "all_pass": false,
+      "initial_phase": 0.0625
+    },
+    {
+      "baseline": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.07431939550487045,
+        "mean_speed_m_s": 1.0002201293937436,
+        "activation_integral_per_m": 0.07430303922189323,
+        "joint_rmse_deg": 5.248640393694436,
+        "pelvis_rmse_m": 0.04921892824648628,
+        "contact_error": 0.022627467105263796,
+        "max_torque_nm": 0.0,
+        "max_torque_rate_nm_s": 0.0,
+        "net_power_w": 0.0
+      },
+      "policy": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.07578841295381099,
+        "mean_speed_m_s": 1.006980181594067,
+        "activation_integral_per_m": 0.07526306310600533,
+        "joint_rmse_deg": 5.495936740178753,
+        "pelvis_rmse_m": 0.09529765410848769,
+        "contact_error": 0.028482730263156418,
+        "max_torque_nm": 5.320489406585693,
+        "max_torque_rate_nm_s": 50.0,
+        "net_power_w": 5.633632172530587
+      },
+      "activation_change_pct": 1.9766272841176047,
+      "per_metre_change_pct": 1.292038514393945,
+      "gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": true
+      },
+      "feasible": false,
+      "timing": {
+        "right": {
+          "peak_torque_nm": 4.823886871337891,
+          "positive_peak_nm": 3.089272975921631,
+          "negative_peak_nm": 4.823886871337891,
+          "target_rmse_nm": 2.28519888820518,
+          "positive_work_fraction": 0.9984584793335434,
+          "net_power_w": 2.4494917202226136,
+          "flexion_frames": 215,
+          "flexion_coverage": 1.0,
+          "extension_frames": 306,
+          "extension_coverage": 0.9901960784313726,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        },
+        "left": {
+          "peak_torque_nm": 5.320489406585693,
+          "positive_peak_nm": 3.752958297729492,
+          "negative_peak_nm": 5.320489406585693,
+          "target_rmse_nm": 2.795123694288435,
+          "positive_work_fraction": 0.9994622564247708,
+          "net_power_w": 3.1841404523079735,
+          "flexion_frames": 225,
+          "flexion_coverage": 0.9911111111111112,
+          "extension_frames": 484,
+          "extension_coverage": 1.0,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        }
+      },
+      "timing_gates": {
+        "right": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        },
+        "left": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        }
+      },
+      "legacy_25nm_s_gait_gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": false
+      },
+      "timing_pass": true,
+      "timing_score": 0.25401612912468075,
+      "all_pass": false,
+      "initial_phase": 0.3125
+    },
+    {
+      "baseline": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.07428368597761036,
+        "mean_speed_m_s": 0.9970940018460245,
+        "activation_integral_per_m": 0.07450018337296302,
+        "joint_rmse_deg": 5.231863697663332,
+        "pelvis_rmse_m": 0.04882269264778722,
+        "contact_error": 0.020834703947369592,
+        "max_torque_nm": 0.0,
+        "max_torque_rate_nm_s": 0.0,
+        "net_power_w": 0.0
+      },
+      "policy": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.07581770035729063,
+        "mean_speed_m_s": 1.004295618930297,
+        "activation_integral_per_m": 0.07549340943859355,
+        "joint_rmse_deg": 5.484059760113358,
+        "pelvis_rmse_m": 0.09528305284306417,
+        "contact_error": 0.02752330043859509,
+        "max_torque_nm": 5.321407318115234,
+        "max_torque_rate_nm_s": 50.0,
+        "net_power_w": 5.823767650337058
+      },
+      "activation_change_pct": 2.0650757423946953,
+      "per_metre_change_pct": 1.333186068359371,
+      "gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": true
+      },
+      "feasible": false,
+      "timing": {
+        "right": {
+          "peak_torque_nm": 4.8293657302856445,
+          "positive_peak_nm": 3.0430963039398193,
+          "negative_peak_nm": 4.8293657302856445,
+          "target_rmse_nm": 2.3139182402668,
+          "positive_work_fraction": 0.9985382888602783,
+          "net_power_w": 2.5664354847159134,
+          "flexion_frames": 215,
+          "flexion_coverage": 1.0,
+          "extension_frames": 323,
+          "extension_coverage": 0.9938080495356038,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        },
+        "left": {
+          "peak_torque_nm": 5.321407318115234,
+          "positive_peak_nm": 3.7918834686279297,
+          "negative_peak_nm": 5.321407318115234,
+          "target_rmse_nm": 2.8197779772548683,
+          "positive_work_fraction": 0.9995691371648543,
+          "net_power_w": 3.257332165621144,
+          "flexion_frames": 245,
+          "flexion_coverage": 1.0,
+          "extension_frames": 483,
+          "extension_coverage": 1.0,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        }
+      },
+      "timing_gates": {
+        "right": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        },
+        "left": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        }
+      },
+      "legacy_25nm_s_gait_gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": false
+      },
+      "timing_pass": true,
+      "timing_score": 0.2566848108760834,
+      "all_pass": false,
+      "initial_phase": 0.5625
+    },
+    {
+      "baseline": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.07463931500821995,
+        "mean_speed_m_s": 0.9993773711514776,
+        "activation_integral_per_m": 0.07468581655218079,
+        "joint_rmse_deg": 5.257522593779906,
+        "pelvis_rmse_m": 0.04876738835996971,
+        "contact_error": 0.02202302631579003,
+        "max_torque_nm": 0.0,
+        "max_torque_rate_nm_s": 0.0,
+        "net_power_w": 0.0
+      },
+      "policy": {
+        "completed": true,
+        "seconds": 12.0,
+        "activation_sq": 0.0762353997070323,
+        "mean_speed_m_s": 1.0061121651226308,
+        "activation_integral_per_m": 0.0757722670988083,
+        "joint_rmse_deg": 5.514377055827126,
+        "pelvis_rmse_m": 0.09448021690560704,
+        "contact_error": 0.028544407894734676,
+        "max_torque_nm": 5.235799789428711,
+        "max_torque_rate_nm_s": 50.0,
+        "net_power_w": 5.572117648785742
+      },
+      "activation_change_pct": 2.1383967666859904,
+      "per_metre_change_pct": 1.454694608404572,
+      "gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": true
+      },
+      "feasible": false,
+      "timing": {
+        "right": {
+          "peak_torque_nm": 4.8171467781066895,
+          "positive_peak_nm": 2.980473041534424,
+          "negative_peak_nm": 4.8171467781066895,
+          "target_rmse_nm": 2.313599807330049,
+          "positive_work_fraction": 0.9983795805017304,
+          "net_power_w": 2.501560452079888,
+          "flexion_frames": 193,
+          "flexion_coverage": 1.0,
+          "extension_frames": 329,
+          "extension_coverage": 0.993920972644377,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        },
+        "left": {
+          "peak_torque_nm": 5.235799789428711,
+          "positive_peak_nm": 3.759531021118164,
+          "negative_peak_nm": 5.235799789428711,
+          "target_rmse_nm": 2.7504820695903627,
+          "positive_work_fraction": 0.9992557371399752,
+          "net_power_w": 3.070557196705854,
+          "flexion_frames": 245,
+          "flexion_coverage": 1.0,
+          "extension_frames": 458,
+          "extension_coverage": 0.980349344978166,
+          "settled_quiet_frames": 0,
+          "inactive_rms_nm": null,
+          "movement_support": 1.0
+        }
+      },
+      "timing_gates": {
+        "right": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        },
+        "left": {
+          "flexion": true,
+          "extension": true,
+          "target_fit": true,
+          "positive_work": true,
+          "movement": true
+        }
+      },
+      "legacy_25nm_s_gait_gates": {
+        "completed": true,
+        "joint": true,
+        "pelvis": false,
+        "speed": true,
+        "contact": true,
+        "torque": true,
+        "slew": false
+      },
+      "timing_pass": true,
+      "timing_score": 0.2532040938460206,
+      "all_pass": false,
+      "initial_phase": 0.8125
+    }
+  ],
+  "quiet": {
+    "samples": 2048,
+    "rms_nm": [
+      0.013564404100179672,
+      0.017974134534597397
+    ],
+    "max_abs_nm": [
+      0.08361246436834335,
+      0.09901104867458344
+    ],
+    "pass_all": true,
+    "limitation": "fixed low-speed histories with varied old torque; not closed-loop stability"
+  },
+  "regression_stress": {
+    "cases": [
+      {
+        "spec": {
+          "mass": 4.0,
+          "length": 0.45,
+          "damping": 1.0,
+          "q": [
+            0.0,
+            0.0
+          ],
+          "v": [
+            0.0,
+            0.0
+          ],
+          "delay": 0.0
+        },
+        "q_peak_rad": 0.0006044715098438936,
+        "baseline_q_peak_rad": 0.0,
+        "tail_velocity_rms_rad_s": 1.3141656194547995e-07,
+        "baseline_tail_velocity_rms_rad_s": 0.0,
+        "tail_applied_rms_nm": 0.0027320536028755255,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      },
+      {
+        "spec": {
+          "mass": 4.0,
+          "length": 0.45,
+          "damping": 1.0,
+          "q": [
+            0.05,
+            -0.05
+          ],
+          "v": [
+            0.0,
+            0.0
+          ],
+          "delay": 0.02
+        },
+        "q_peak_rad": 0.049735635085338896,
+        "baseline_q_peak_rad": 0.049732602256737715,
+        "tail_velocity_rms_rad_s": 3.7221782051261047e-06,
+        "baseline_tail_velocity_rms_rad_s": 1.249943953477144e-05,
+        "tail_applied_rms_nm": 0.0027319230535030824,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      },
+      {
+        "spec": {
+          "mass": 2.0,
+          "length": 0.35,
+          "damping": 0.2,
+          "q": [
+            0.05,
+            -0.05
+          ],
+          "v": [
+            0.0,
+            0.0
+          ],
+          "delay": 0.02
+        },
+        "q_peak_rad": 0.04975171318126823,
+        "baseline_q_peak_rad": 0.04974425431342747,
+        "tail_velocity_rms_rad_s": 0.0001555940876339673,
+        "baseline_tail_velocity_rms_rad_s": 0.0014384896373537555,
+        "tail_applied_rms_nm": 0.0027644431504536045,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      },
+      {
+        "spec": {
+          "mass": 8.0,
+          "length": 0.55,
+          "damping": 2.0,
+          "q": [
+            0.05,
+            -0.05
+          ],
+          "v": [
+            0.0,
+            0.0
+          ],
+          "delay": 0.02
+        },
+        "q_peak_rad": 0.04975412768955066,
+        "baseline_q_peak_rad": 0.04975298154509189,
+        "tail_velocity_rms_rad_s": 7.066481596664179e-05,
+        "baseline_tail_velocity_rms_rad_s": 0.00011285694322565427,
+        "tail_applied_rms_nm": 0.0027165991879230236,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      },
+      {
+        "spec": {
+          "mass": 2.5,
+          "length": 0.38,
+          "damping": 0.35,
+          "q": [
+            0.12,
+            -0.08
+          ],
+          "v": [
+            0.2,
+            -0.1
+          ],
+          "delay": 0.04
+        },
+        "q_peak_rad": 0.1257543959830487,
+        "baseline_q_peak_rad": 0.12575341538981163,
+        "tail_velocity_rms_rad_s": 0.00022932568503205173,
+        "baseline_tail_velocity_rms_rad_s": 0.000641792177433644,
+        "tail_applied_rms_nm": 0.002748040671823867,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      },
+      {
+        "spec": {
+          "mass": 7.5,
+          "length": 0.52,
+          "damping": 1.7,
+          "q": [
+            -0.11,
+            0.12
+          ],
+          "v": [
+            -0.15,
+            0.2
+          ],
+          "delay": 0.04
+        },
+        "q_peak_rad": 0.12585482652226157,
+        "baseline_q_peak_rad": 0.12586862388485343,
+        "tail_velocity_rms_rad_s": 0.00020491640482431258,
+        "baseline_tail_velocity_rms_rad_s": 0.00030677013850786164,
+        "tail_applied_rms_nm": 0.0027296285982608623,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      },
+      {
+        "spec": {
+          "mass": 5.0,
+          "length": 0.48,
+          "damping": 0.7,
+          "q": [
+            0.1,
+            0.0
+          ],
+          "v": [
+            0.25,
+            0.0
+          ],
+          "delay": 0.02
+        },
+        "q_peak_rad": 0.11045228185778817,
+        "baseline_q_peak_rad": 0.11045320780174207,
+        "tail_velocity_rms_rad_s": 0.0013670125459306261,
+        "baseline_tail_velocity_rms_rad_s": 0.0018029803338725507,
+        "tail_applied_rms_nm": 0.0027195080819637178,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      },
+      {
+        "spec": {
+          "mass": 3.5,
+          "length": 0.42,
+          "damping": 0.5,
+          "q": [
+            0.08,
+            0.08
+          ],
+          "v": [
+            0.18,
+            0.18
+          ],
+          "delay": 0.04
+        },
+        "q_peak_rad": 0.08654179073937114,
+        "baseline_q_peak_rad": 0.08654952945250359,
+        "tail_velocity_rms_rad_s": 0.0005822641718139554,
+        "baseline_tail_velocity_rms_rad_s": 0.0006821094245309243,
+        "tail_applied_rms_nm": 0.0027375730391772804,
+        "gates": {
+          "no_extra_excursion": true,
+          "no_sustained_oscillation": true,
+          "low_uncommanded_torque": true
+        },
+        "pass_all": true
+      }
+    ],
+    "pass_count": 8,
+    "pass_all": true,
+    "limitation": "uncalibrated passive legs, not wearable or human stop-start validation"
+  },
+  "new_stress": null,
+  "decision": {
+    "amplitude_8nm_all_directions": false,
+    "eligible_simulation_candidate": false,
+    "deployable": false
+  }
+}

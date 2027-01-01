@@ -1,0 +1,19 @@
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 8.0740.
+
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\locate_uphill.py", line 15, in <module>
+    if __name__=='__main__':diagnose()
+                            ^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\locate_uphill.py", line 7, in diagnose
+    rec=stable_measure(env,model,sensor,'test')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\evaluation_fix.py", line 25, in stable_measure
+    rows.append(run_case(env,case,observer,model,prior['zero'] if prior else None,noise))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\evaluation_fix.py", line 14, in run_case
+    return dict(case=case,zero=base,assisted=other,paired=compare(base,other) if base['success'] else None)
+                                                          ^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\hip_controller.py", line 105, in compare
+    dr=a['activation']/max(base['activation'],1.e-8)-1
+       ~^^^^^^^^^^^^^^
+KeyError: 'activation'

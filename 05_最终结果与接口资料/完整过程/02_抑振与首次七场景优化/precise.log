@@ -1,0 +1,98 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.43 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.17 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 2.90 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 3.18 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 1.83 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.14 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 1.32 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 1.91 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 1.57 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.67 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.10 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.09 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 1.14 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 4.51 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.02 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.63 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 3.35 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.44 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.10 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 2.41 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.02 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 2.71 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 2.42 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.34 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.08 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.20 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 2.21 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.61 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.01 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.04 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.05 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 2.83 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.14 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.52 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.05 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.04 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.00 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.25 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 2.87 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.13 ms  (cached)
+09:12:18 PRECHECK 4096 7.916241884231567e-07 0
+09:12:18 READY stair_descent 4096 candidate.pt zero mismatch 7.916241884231567e-07
+09:12:24 LEARN stair_descent 1 65536 10721 41.34 1.2058047786922543e-06
+09:12:35 LEARN stair_descent 3 196608 11843 53.75 0.006837685126811266
+09:13:03 LEARN stair_descent 8 524288 11745 56.72 0.006058545783162117
+09:13:48 LEARN stair_descent 16 1048576 11785 60.66 0.00559051800519228
+09:13:57 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 5, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.2769286495303416, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.106823342733236}
+09:14:06 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -0.6081487782502821, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1064850486204922}
+09:14:06 CHECK stair_descent prev_individual [1, 0, 5, 12, 14, 1.822539]
+09:14:15 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 6, 'gait_ok': 5, 'improved': 4, 'active': 7, 'mean_effort_change_pct': -0.9961227979804569, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2124250734405537}
+09:14:24 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 6, 'gait_ok': 5, 'improved': 3, 'active': 7, 'mean_effort_change_pct': -0.6641343408349635, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1663440632098874}
+09:14:24 CHECK stair_descent prev_shared [1, 0, 5, 10, 12, 1.390129]
+09:14:33 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.122946315377847, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0953269165470005}
+09:14:43 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -0.6490392324197283, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0902020237342467}
+09:14:43 CHECK stair_descent step16 [1, 1, 6, 13, 14, 1.845993]
+09:15:27 LEARN stair_descent 24 1572864 11838 64.22 0.0034032491967082024
+09:16:11 LEARN stair_descent 32 2097152 11845 60.72 0.006968038156628609
+09:16:56 LEARN stair_descent 40 2621440 11708 63.66 0.009173175320029259
+09:17:40 LEARN stair_descent 48 3145728 11878 56.62 0.005685192532837391
+09:18:24 LEARN stair_descent 56 3670016 11854 58.38 0.005965681746602058
+09:18:34 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -1.2162386854246674, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1338747297434986}
+09:18:43 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -0.7956143525963775, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1277507328009797}
+09:18:43 CHECK stair_descent step56 [1, 1, 7, 14, 14, 2.125927]
+09:19:28 LEARN stair_descent 64 4194304 11718 58.09 0.00924041960388422
+09:20:12 LEARN stair_descent 72 4718592 11888 60.66 0.006156201008707285
+09:20:56 LEARN stair_descent 80 5242880 11881 63.47 0.008504766970872879
+09:21:40 LEARN stair_descent 88 5767168 11788 59.53 0.006514617707580328
+09:22:25 LEARN stair_descent 96 6291456 11770 64.72 0.006822079420089722
+09:23:10 LEARN stair_descent 104 6815744 11545 59.34 0.008271322585642338
+09:23:19 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.3174625765200234, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1945158460293661}
+09:23:29 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -0.9282461951301652, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1931919900991719}
+09:23:29 CHECK stair_descent step104 [1, 1, 6, 13, 14, 2.082854]
+09:24:12 LEARN stair_descent 112 7340032 12256 58.06 0.003745376132428646
+09:24:54 LEARN stair_descent 120 7864320 12242 59.97 0.0061424789018929005
+09:25:37 LEARN stair_descent 128 8388608 12240 60.59 0.007632961962372065
+09:26:20 LEARN stair_descent 136 8912896 12143 62.16 0.006803822237998247
+09:27:03 LEARN stair_descent 144 9437184 12418 61.56 0.005102004390209913
+09:27:45 LEARN stair_descent 152 9961472 12299 58.22 0.005749097093939781
+09:27:54 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -0.939993959812394, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.232149530683325}
+09:28:04 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.108860360435228, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2140866172309401}
+09:28:04 CHECK stair_descent step152 [1, 1, 6, 13, 14, 1.984427]
+09:28:46 LEARN stair_descent 160 10485760 12246 57.56 0.0057222614996135235
+09:29:29 LEARN stair_descent 168 11010048 12376 64.97 0.006295664701610804
+09:30:11 LEARN stair_descent 176 11534336 12323 65.19 0.003710393561050296
+09:30:54 LEARN stair_descent 184 12058624 12353 59.72 0.007199454121291637
+09:31:37 LEARN stair_descent 192 12582912 12240 65.53 0.004432951100170612
+09:32:19 LEARN stair_descent 200 13107200 12266 61.5 0.005094427149742842
+09:32:28 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -1.1395997417602823, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.269887237608645}
+09:32:38 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -0.8048412629392677, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.24337008736572}
+09:32:38 CHECK stair_descent step200 [1, 1, 6, 13, 14, 1.932221]
+09:32:38 FINISH stair_descent 200 13107200 [1, 1, 7, 14, 14, 2.125927]

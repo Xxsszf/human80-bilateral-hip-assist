@@ -1,0 +1,513 @@
+{
+  "results": {
+    "trials": 8,
+    "zero_success": 8,
+    "assisted_success": 8,
+    "both_complete": 8,
+    "gait_ok": 8,
+    "improved": 8,
+    "active": 8,
+    "mean_effort_change_pct": -0.87960617398046,
+    "deployable": false,
+    "std_success": true,
+    "torque_rms_mean": 1.2945983020035825
+  },
+  "cases": [
+    {
+      "case": [
+        0,
+        0.0,
+        0.0
+      ],
+      "zero": {
+        "start_index": 0,
+        "duration_s": 10.5,
+        "progress": 0.9983118948476382,
+        "last_position_m": 4.415,
+        "final_error_m": 0.0219,
+        "path_rmse_m": 0.0363,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3146
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06590399459628665,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 525
+      },
+      "assisted": {
+        "start_index": 0,
+        "duration_s": 10.5,
+        "progress": 0.9974439216059515,
+        "last_position_m": 4.411,
+        "final_error_m": 0.0224,
+        "path_rmse_m": 0.0337,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3149
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06535706998691113,
+        "rms": 1.2914405019671953,
+        "peak": 2.549152135848999,
+        "gate_zero": 67,
+        "frames": 525
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -0.8298808178864858,
+        "active": true,
+        "improved": true
+      }
+    },
+    {
+      "case": [
+        8,
+        -0.010307403245414931,
+        0.027858160048336356
+      ],
+      "zero": {
+        "start_index": 8,
+        "duration_s": 10.42,
+        "progress": 0.9976011817427073,
+        "last_position_m": 4.411,
+        "final_error_m": 0.0215,
+        "path_rmse_m": 0.0344,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3156
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06643074769545428,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 521
+      },
+      "assisted": {
+        "start_index": 8,
+        "duration_s": 10.42,
+        "progress": 0.9978202655051853,
+        "last_position_m": 4.412,
+        "final_error_m": 0.0228,
+        "path_rmse_m": 0.0304,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3135
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06592053142187324,
+        "rms": 1.2902972109571686,
+        "peak": 2.551645278930664,
+        "gate_zero": 75,
+        "frames": 521
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -0.7680423467760433,
+        "active": true,
+        "improved": true
+      }
+    },
+    {
+      "case": [
+        20,
+        0.006175021324040329,
+        0.014608697868849767
+      ],
+      "zero": {
+        "start_index": 20,
+        "duration_s": 10.3,
+        "progress": 0.9976336291572959,
+        "last_position_m": 4.412,
+        "final_error_m": 0.0215,
+        "path_rmse_m": 0.0353,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3156
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06686134990573815,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 515
+      },
+      "assisted": {
+        "start_index": 20,
+        "duration_s": 10.3,
+        "progress": 0.9976942800593631,
+        "last_position_m": 4.412,
+        "final_error_m": 0.0223,
+        "path_rmse_m": 0.0314,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3144
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06627614338048968,
+        "rms": 1.2926031524313397,
+        "peak": 2.5573205947875977,
+        "gate_zero": 71,
+        "frames": 515
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -0.8752538291157852,
+        "active": true,
+        "improved": true
+      }
+    },
+    {
+      "case": [
+        34,
+        -0.010055709354916387,
+        -0.03206446564624578
+      ],
+      "zero": {
+        "start_index": 34,
+        "duration_s": 10.16,
+        "progress": 0.997640088588777,
+        "last_position_m": 4.412,
+        "final_error_m": 0.0215,
+        "path_rmse_m": 0.0352,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3156
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06750891574664336,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 508
+      },
+      "assisted": {
+        "start_index": 34,
+        "duration_s": 10.16,
+        "progress": 0.9976441546169597,
+        "last_position_m": 4.412,
+        "final_error_m": 0.0224,
+        "path_rmse_m": 0.0311,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3144
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.0669186582741626,
+        "rms": 1.3230185410926987,
+        "peak": 2.5530428886413574,
+        "gate_zero": 75,
+        "frames": 508
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -0.8743400274653479,
+        "active": true,
+        "improved": true
+      }
+    },
+    {
+      "case": [
+        48,
+        -0.008469814875134717,
+        0.025007962384600145
+      ],
+      "zero": {
+        "start_index": 48,
+        "duration_s": 10.02,
+        "progress": 0.9984748543370879,
+        "last_position_m": 4.415,
+        "final_error_m": 0.0223,
+        "path_rmse_m": 0.0344,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3143
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06942267406602476,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 501
+      },
+      "assisted": {
+        "start_index": 48,
+        "duration_s": 10.02,
+        "progress": 0.9973073875673012,
+        "last_position_m": 4.41,
+        "final_error_m": 0.0219,
+        "path_rmse_m": 0.0311,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3157
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06866667782423906,
+        "rms": 1.2878404342247831,
+        "peak": 2.6146750450134277,
+        "gate_zero": 77,
+        "frames": 501
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -1.0889759750059569,
+        "active": true,
+        "improved": true
+      }
+    },
+    {
+      "case": [
+        62,
+        0.005711713242410713,
+        0.019328177943569565
+      ],
+      "zero": {
+        "start_index": 62,
+        "duration_s": 9.88,
+        "progress": 0.9974845270090817,
+        "last_position_m": 4.411,
+        "final_error_m": 0.0213,
+        "path_rmse_m": 0.0341,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3161
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.0692470121791857,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 494
+      },
+      "assisted": {
+        "start_index": 62,
+        "duration_s": 9.88,
+        "progress": 0.9979352714995604,
+        "last_position_m": 4.413,
+        "final_error_m": 0.023,
+        "path_rmse_m": 0.0302,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3131
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06871851256616746,
+        "rms": 1.304585329958958,
+        "peak": 2.551999092102051,
+        "gate_zero": 73,
+        "frames": 494
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -0.7632092654780376,
+        "active": true,
+        "improved": true
+      }
+    },
+    {
+      "case": [
+        74,
+        0.0028116739013742276,
+        -0.0328028283092664
+      ],
+      "zero": {
+        "start_index": 74,
+        "duration_s": 9.76,
+        "progress": 0.9979137626112727,
+        "last_position_m": 4.413,
+        "final_error_m": 0.0203,
+        "path_rmse_m": 0.0358,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3162
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06832790229648053,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 488
+      },
+      "assisted": {
+        "start_index": 74,
+        "duration_s": 9.76,
+        "progress": 0.9975887236560439,
+        "last_position_m": 4.411,
+        "final_error_m": 0.0222,
+        "path_rmse_m": 0.0325,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3149
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.0676776238686643,
+        "rms": 1.292618840268516,
+        "peak": 2.5528173446655273,
+        "gate_zero": 76,
+        "frames": 488
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -0.95170260751547,
+        "active": true,
+        "improved": true
+      }
+    },
+    {
+      "case": [
+        88,
+        0.0009501008912838008,
+        -0.0009576000780502289
+      ],
+      "zero": {
+        "start_index": 88,
+        "duration_s": 9.62,
+        "progress": 0.9976128099901548,
+        "last_position_m": 4.411,
+        "final_error_m": 0.0214,
+        "path_rmse_m": 0.0369,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3173
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06811436184631578,
+        "rms": 0.0,
+        "peak": 0.0,
+        "gate_zero": 0,
+        "frames": 481
+      },
+      "assisted": {
+        "start_index": 88,
+        "duration_s": 9.62,
+        "progress": 0.9977693178367975,
+        "last_position_m": 4.412,
+        "final_error_m": 0.0225,
+        "path_rmse_m": 0.0336,
+        "touched": [
+          0,
+          1,
+          2
+        ],
+        "checks": {
+          "missing_surfaces": [],
+          "height_change_m": 0.3155
+        },
+        "success": true,
+        "outcome": "complete",
+        "activation": 0.06751124696024326,
+        "rms": 1.2743824051280008,
+        "peak": 2.5566935539245605,
+        "gate_zero": 76,
+        "frames": 481
+      },
+      "paired": {
+        "complete": true,
+        "tracking_ok": true,
+        "effort_change_pct": -0.8854445226005536,
+        "active": true,
+        "improved": true
+      }
+    }
+  ]
+}

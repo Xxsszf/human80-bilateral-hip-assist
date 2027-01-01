@@ -1,0 +1,728 @@
+[
+  {
+    "scale": 1.0,
+    "uphill": [
+      {
+        "case": [
+          75,
+          0.0027721845647706526,
+          -0.015273988563268892
+        ],
+        "zero": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9977461563017451,
+          "last_position_m": 4.412,
+          "final_error_m": 0.0208,
+          "path_rmse_m": 0.0381,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3161
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06839918873978387,
+          "rms": 0.0,
+          "peak": 0.0,
+          "gate_zero": 0,
+          "frames": 488
+        },
+        "assisted": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9962366789763609,
+          "last_position_m": 4.405,
+          "final_error_m": 0.0284,
+          "path_rmse_m": 0.0345,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3113
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06751588142469311,
+          "rms": 1.5259771047915935,
+          "peak": 2.557265281677246,
+          "gate_zero": 93,
+          "frames": 488
+        },
+        "paired": {
+          "complete": true,
+          "tracking_ok": true,
+          "effort_change_pct": -1.2914002802740687,
+          "active": true,
+          "improved": true
+        }
+      }
+    ],
+    "stop": [
+      {
+        "key": "variable_speed",
+        "delay": 0.04,
+        "mode": "frozen",
+        "extra_peak_rad": 0.12546563982662873,
+        "extra_speed_rms": 0.001639156919569229,
+        "torque_rms": 0.0,
+        "peak_torque": 2.5338845252990723,
+        "net_work_j": 0.6693163959577341,
+        "passed": false,
+        "last_output_s": 0.08,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.02,
+        "mode": "settling",
+        "extra_peak_rad": 0.0005515175981416487,
+        "extra_speed_rms": -0.00017228166595689622,
+        "torque_rms": 0.0,
+        "peak_torque": 1.3219128847122192,
+        "net_work_j": -0.054696380900715005,
+        "passed": true,
+        "last_output_s": 0.06,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.07964364548145597,
+        "extra_speed_rms": 0.001071599108289056,
+        "torque_rms": 0.0,
+        "peak_torque": 2.4289867877960205,
+        "net_work_j": 0.44590416218439594,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      },
+      {
+        "key": "uphill",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": -5.8787008409777464e-05,
+        "extra_speed_rms": 0.0009140937137176678,
+        "torque_rms": 0.0,
+        "peak_torque": 2.2819783687591553,
+        "net_work_j": 0.3259773858558801,
+        "passed": true,
+        "last_output_s": 0.12,
+        "tail_settled": true
+      }
+    ]
+  },
+  {
+    "scale": 0.94,
+    "uphill": [
+      {
+        "case": [
+          75,
+          0.0027721845647706526,
+          -0.015273988563268892
+        ],
+        "zero": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9977461563017451,
+          "last_position_m": 4.412,
+          "final_error_m": 0.0208,
+          "path_rmse_m": 0.0381,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3161
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06839918873978387,
+          "rms": 0.0,
+          "peak": 0.0,
+          "gate_zero": 0,
+          "frames": 488
+        },
+        "assisted": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9964485062475029,
+          "last_position_m": 4.406,
+          "final_error_m": 0.0288,
+          "path_rmse_m": 0.0345,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3102
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06759525502153338,
+          "rms": 1.4402497210298422,
+          "peak": 2.4726738929748535,
+          "gate_zero": 94,
+          "frames": 488
+        },
+        "paired": {
+          "complete": true,
+          "tracking_ok": true,
+          "effort_change_pct": -1.1753556336888127,
+          "active": true,
+          "improved": true
+        }
+      }
+    ],
+    "stop": [
+      {
+        "key": "variable_speed",
+        "delay": 0.04,
+        "mode": "frozen",
+        "extra_peak_rad": 0.12056962207069577,
+        "extra_speed_rms": 0.0015671015797782198,
+        "torque_rms": 0.0,
+        "peak_torque": 2.465928316116333,
+        "net_work_j": 0.6409979785800574,
+        "passed": false,
+        "last_output_s": 0.08,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.02,
+        "mode": "settling",
+        "extra_peak_rad": 0.0005096723181514662,
+        "extra_speed_rms": -0.00016152874811421573,
+        "torque_rms": 0.0,
+        "peak_torque": 1.2549159526824951,
+        "net_work_j": -0.05199100252137038,
+        "passed": true,
+        "last_output_s": 0.06,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.07407337389878921,
+        "extra_speed_rms": 0.000997714070813659,
+        "torque_rms": 0.0,
+        "peak_torque": 2.3797833919525146,
+        "net_work_j": 0.4212152329545936,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      },
+      {
+        "key": "uphill",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": -4.431671477167498e-05,
+        "extra_speed_rms": 0.0008675484836799547,
+        "torque_rms": 0.0,
+        "peak_torque": 2.2276835441589355,
+        "net_work_j": 0.30874532140513145,
+        "passed": true,
+        "last_output_s": 0.12,
+        "tail_settled": true
+      }
+    ]
+  },
+  {
+    "scale": 0.84,
+    "uphill": [
+      {
+        "case": [
+          75,
+          0.0027721845647706526,
+          -0.015273988563268892
+        ],
+        "zero": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9977461563017451,
+          "last_position_m": 4.412,
+          "final_error_m": 0.0208,
+          "path_rmse_m": 0.0381,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3161
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06839918873978387,
+          "rms": 0.0,
+          "peak": 0.0,
+          "gate_zero": 0,
+          "frames": 488
+        },
+        "assisted": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9962472303297111,
+          "last_position_m": 4.405,
+          "final_error_m": 0.0272,
+          "path_rmse_m": 0.0349,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3128
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06758516028139278,
+          "rms": 1.2859755279472074,
+          "peak": 2.313192129135132,
+          "gate_zero": 111,
+          "frames": 488
+        },
+        "paired": {
+          "complete": true,
+          "tracking_ok": true,
+          "effort_change_pct": -1.1901142007516574,
+          "active": true,
+          "improved": true
+        }
+      }
+    ],
+    "stop": [
+      {
+        "key": "variable_speed",
+        "delay": 0.04,
+        "mode": "frozen",
+        "extra_peak_rad": 0.11074158663494493,
+        "extra_speed_rms": 0.001432913713423585,
+        "torque_rms": 0.0,
+        "peak_torque": 2.332679271697998,
+        "net_work_j": 0.5894930214580694,
+        "passed": false,
+        "last_output_s": 0.08,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.02,
+        "mode": "settling",
+        "extra_peak_rad": 0.0004395258854490436,
+        "extra_speed_rms": -0.00014228094410868863,
+        "torque_rms": 0.0,
+        "peak_torque": 1.1387709379196167,
+        "net_work_j": -0.04723442494823461,
+        "passed": true,
+        "last_output_s": 0.04,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.06464990590562814,
+        "extra_speed_rms": 0.0008709679389288603,
+        "torque_rms": 0.0,
+        "peak_torque": 2.278837203979492,
+        "net_work_j": 0.3796950875557093,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      },
+      {
+        "key": "uphill",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": -2.1916075534589297e-05,
+        "extra_speed_rms": 0.0007828255645128167,
+        "torque_rms": 0.0,
+        "peak_torque": 2.119088649749756,
+        "net_work_j": 0.27759297631491575,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      }
+    ]
+  },
+  {
+    "scale": 0.72,
+    "uphill": [
+      {
+        "case": [
+          75,
+          0.0027721845647706526,
+          -0.015273988563268892
+        ],
+        "zero": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9977461563017451,
+          "last_position_m": 4.412,
+          "final_error_m": 0.0208,
+          "path_rmse_m": 0.0381,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3161
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06839918873978387,
+          "rms": 0.0,
+          "peak": 0.0,
+          "gate_zero": 0,
+          "frames": 488
+        },
+        "assisted": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9969041555942021,
+          "last_position_m": 4.408,
+          "final_error_m": 0.0262,
+          "path_rmse_m": 0.0351,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.312
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.0677135075246225,
+          "rms": 1.1239982342994441,
+          "peak": 2.072225332260132,
+          "gate_zero": 110,
+          "frames": 488
+        },
+        "paired": {
+          "complete": true,
+          "tracking_ok": true,
+          "effort_change_pct": -1.0024698067252813,
+          "active": true,
+          "improved": true
+        }
+      }
+    ],
+    "stop": [
+      {
+        "key": "variable_speed",
+        "delay": 0.04,
+        "mode": "frozen",
+        "extra_peak_rad": 0.09669192517378133,
+        "extra_speed_rms": 0.0012451927974983356,
+        "torque_rms": 0.0,
+        "peak_torque": 2.135242223739624,
+        "net_work_j": 0.5184470118807089,
+        "passed": true,
+        "last_output_s": 0.06,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.02,
+        "mode": "settling",
+        "extra_peak_rad": 0.00035474533810131437,
+        "extra_speed_rms": -0.0001200064186788214,
+        "torque_rms": 0.0,
+        "peak_torque": 0.9923518896102905,
+        "net_work_j": -0.041772327245206214,
+        "passed": true,
+        "last_output_s": 0.04,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.05226874623197497,
+        "extra_speed_rms": 0.0007057884991594158,
+        "torque_rms": 0.0,
+        "peak_torque": 2.119765043258667,
+        "net_work_j": 0.3269388469292246,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      },
+      {
+        "key": "uphill",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": -1.004046746400089e-05,
+        "extra_speed_rms": 0.0006743982890827834,
+        "torque_rms": 0.0,
+        "peak_torque": 1.9537994861602783,
+        "net_work_j": 0.23815452903285067,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      }
+    ]
+  },
+  {
+    "scale": 0.57,
+    "uphill": [
+      {
+        "case": [
+          75,
+          0.0027721845647706526,
+          -0.015273988563268892
+        ],
+        "zero": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9977461563017451,
+          "last_position_m": 4.412,
+          "final_error_m": 0.0208,
+          "path_rmse_m": 0.0381,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3161
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06839918873978387,
+          "rms": 0.0,
+          "peak": 0.0,
+          "gate_zero": 0,
+          "frames": 488
+        },
+        "assisted": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9971424093043544,
+          "last_position_m": 4.409,
+          "final_error_m": 0.025,
+          "path_rmse_m": 0.0352,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3129
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.0677655299591823,
+          "rms": 0.8921422685712299,
+          "peak": 1.7790850400924683,
+          "gate_zero": 110,
+          "frames": 488
+        },
+        "paired": {
+          "complete": true,
+          "tracking_ok": true,
+          "effort_change_pct": -0.9264127137709965,
+          "active": true,
+          "improved": true
+        }
+      }
+    ],
+    "stop": [
+      {
+        "key": "variable_speed",
+        "delay": 0.04,
+        "mode": "frozen",
+        "extra_peak_rad": 0.07420430524420496,
+        "extra_speed_rms": 0.0009602140970523809,
+        "torque_rms": 0.0,
+        "peak_torque": 1.8228803873062134,
+        "net_work_j": 0.41366097150328307,
+        "passed": true,
+        "last_output_s": 0.06,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.02,
+        "mode": "settling",
+        "extra_peak_rad": 0.00024797098645812365,
+        "extra_speed_rms": -9.075038827239222e-05,
+        "torque_rms": 0.0,
+        "peak_torque": 0.7994786500930786,
+        "net_work_j": -0.03447912721784783,
+        "passed": true,
+        "last_output_s": 0.04,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.036613896140706426,
+        "extra_speed_rms": 0.0004963035676044756,
+        "torque_rms": 0.0,
+        "peak_torque": 1.8487982749938965,
+        "net_work_j": 0.2627163071173649,
+        "passed": true,
+        "last_output_s": 0.08,
+        "tail_settled": true
+      },
+      {
+        "key": "uphill",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.0,
+        "extra_speed_rms": 0.0005278929809330755,
+        "torque_rms": 0.0,
+        "peak_torque": 1.6837923526763916,
+        "net_work_j": 0.18555454250860107,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      }
+    ]
+  },
+  {
+    "scale": 0.42,
+    "uphill": [
+      {
+        "case": [
+          75,
+          0.0027721845647706526,
+          -0.015273988563268892
+        ],
+        "zero": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9977461563017451,
+          "last_position_m": 4.412,
+          "final_error_m": 0.0208,
+          "path_rmse_m": 0.0381,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3161
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06839918873978387,
+          "rms": 0.0,
+          "peak": 0.0,
+          "gate_zero": 0,
+          "frames": 488
+        },
+        "assisted": {
+          "start_index": 75,
+          "duration_s": 9.75,
+          "progress": 0.9974515744037984,
+          "last_position_m": 4.411,
+          "final_error_m": 0.0229,
+          "path_rmse_m": 0.0356,
+          "touched": [
+            0,
+            1,
+            2
+          ],
+          "checks": {
+            "missing_surfaces": [],
+            "height_change_m": 0.3147
+          },
+          "success": true,
+          "outcome": "complete",
+          "activation": 0.06783360058729888,
+          "rms": 0.6650897472531757,
+          "peak": 1.3775744438171387,
+          "gate_zero": 76,
+          "frames": 488
+        },
+        "paired": {
+          "complete": true,
+          "tracking_ok": true,
+          "effort_change_pct": -0.8268930712565847,
+          "active": true,
+          "improved": true
+        }
+      }
+    ],
+    "stop": [
+      {
+        "key": "variable_speed",
+        "delay": 0.04,
+        "mode": "frozen",
+        "extra_peak_rad": 0.04773196013116976,
+        "extra_speed_rms": 0.0006345918922145075,
+        "torque_rms": 0.0,
+        "peak_torque": 1.4321378469467163,
+        "net_work_j": 0.2973625983758596,
+        "passed": true,
+        "last_output_s": 0.06,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.02,
+        "mode": "settling",
+        "extra_peak_rad": 0.00016591616396754993,
+        "extra_speed_rms": -6.211561340622746e-05,
+        "torque_rms": 0.0,
+        "peak_torque": 0.5972318649291992,
+        "net_work_j": -0.027112458851035838,
+        "passed": true,
+        "last_output_s": 0.04,
+        "tail_settled": true
+      },
+      {
+        "key": "rough_terrain",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.023247523125085046,
+        "extra_speed_rms": 0.0003040418161016738,
+        "torque_rms": 0.0,
+        "peak_torque": 1.6566896438598633,
+        "net_work_j": 0.20690816350610303,
+        "passed": true,
+        "last_output_s": 0.08,
+        "tail_settled": true
+      },
+      {
+        "key": "uphill",
+        "delay": 0.06,
+        "mode": "settling",
+        "extra_peak_rad": 0.0,
+        "extra_speed_rms": 0.00037427632091316214,
+        "torque_rms": 0.0,
+        "peak_torque": 1.3349028825759888,
+        "net_work_j": 0.13177507175464223,
+        "passed": true,
+        "last_output_s": 0.1,
+        "tail_settled": true
+      }
+    ]
+  }
+]

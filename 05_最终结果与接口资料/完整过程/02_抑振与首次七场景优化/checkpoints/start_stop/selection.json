@@ -1,0 +1,41 @@
+{
+  "label": "step16",
+  "rank": [
+    1,
+    1,
+    7,
+    15,
+    16,
+    1.480331
+  ],
+  "metrics": {
+    "clean": {
+      "trials": 8,
+      "zero_success": 8,
+      "assisted_success": 8,
+      "both_complete": 8,
+      "gait_ok": 8,
+      "improved": 7,
+      "active": 8,
+      "mean_effort_change_pct": -0.3536345830739168,
+      "deployable": false,
+      "std_success": true,
+      "torque_rms_mean": 0.678529194664942
+    },
+    "delay": {
+      "trials": 8,
+      "zero_success": 8,
+      "assisted_success": 8,
+      "both_complete": 8,
+      "gait_ok": 7,
+      "improved": 7,
+      "active": 8,
+      "mean_effort_change_pct": -0.3670265066525402,
+      "deployable": false,
+      "std_success": true,
+      "torque_rms_mean": 0.6764806747895937
+    }
+  },
+  "sim_only": true,
+  "deployable": false
+}

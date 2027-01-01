@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 137, in <module>
+    elif mode=='snapshot':pack(PREV,ROOT/'guarded_baseline.pt','old_with_guard')
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 80, in pack
+    release_gate=torch.load(BRAKE,map_location='cpu',weights_only=True),
+                            ^^^^^
+NameError: name 'BRAKE' is not defined

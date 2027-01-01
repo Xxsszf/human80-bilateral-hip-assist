@@ -1,0 +1,52 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.45 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.46 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 3.14 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 2.98 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 2.27 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.63 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 1.97 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 1.40 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 1.58 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.49 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.29 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.15 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 3.15 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 2.16 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.15 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.71 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 3.63 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.59 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.64 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 3.84 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.12 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 3.03 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 1.27 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.65 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.71 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.27 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.10 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.06 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.10 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.23 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.49 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 4.85 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.33 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.62 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.25 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.47 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.66 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.46 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 3.21 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.75 ms  (cached)
+23:43:06 check start_stop {'steps': 16384, 'kl': 0.008564441464841366, 'reward': 2.4317192583112046e-05, 'active': 0.02044677734375, 'activation_gain': 6.14779710303992e-05, 'mean_abs_torque': 0.007229124195873737, 'failed_assist': 0, 'failed_zero': 0, 'it': 1, 'wall_s': 3.05, 'pair_steps_sec': 5373, 'gpu_free_mib': 5414.0, 'temp_c': 48.03, 'gpu_pct': 8.0, 'at': '2026-12-31 23:43:06'}
+23:43:08 check start_stop {'steps': 32768, 'kl': 0.0035686518531292677, 'reward': -0.013590378686785698, 'active': 0.84326171875, 'activation_gain': -0.00031309426412917674, 'mean_abs_torque': 0.2901874780654907, 'failed_assist': 0, 'failed_zero': 0, 'it': 2, 'wall_s': 5.04, 'pair_steps_sec': 8530, 'gpu_free_mib': 5413.0, 'temp_c': 55.78, 'gpu_pct': 96.0, 'at': '2026-12-31 23:43:08'}
+23:43:10 check start_stop {'steps': 49152, 'kl': 0.002026363741606474, 'reward': -0.01350248884409666, 'active': 0.8941650390625, 'activation_gain': -0.00027153510018251836, 'mean_abs_torque': 0.31774383783340454, 'failed_assist': 0, 'failed_zero': 0, 'it': 3, 'wall_s': 7.0, 'pair_steps_sec': 8560, 'gpu_free_mib': 5395.0, 'temp_c': 53.91, 'gpu_pct': 65.0, 'at': '2026-12-31 23:43:10'}
+23:43:13 check start_stop validation [1, 1, 1, 1, 1, 1, 0.3963273608821094] {'trials': 1, 'zero_success': 1, 'assisted_success': 1, 'both_complete': 1, 'gait_ok': 1, 'improved': 1, 'active': 1, 'mean_effort_change_pct': -0.3963273608821094, 'deployable': False}
+23:43:13 TRAIN END check start_stop [1, 1, 1, 1, 1, 1, 0.3963273608821094]

@@ -1,0 +1,47 @@
+{
+  "tested": [
+    {
+      "worlds": 1024,
+      "pairs": 512,
+      "pair_steps_per_s": 8621,
+      "free_mib": 5585.0,
+      "peak_c": 64.97,
+      "samples": [
+        1.9418238000071142,
+        1.8677375999977812,
+        1.9004635000019334
+      ],
+      "zero_difference": 2.2277235984802246e-06,
+      "usable": true
+    },
+    {
+      "worlds": 2048,
+      "pairs": 1024,
+      "pair_steps_per_s": 11337,
+      "free_mib": 5289.0,
+      "peak_c": 70.03,
+      "samples": [
+        2.948343999989447,
+        2.8894848999916576,
+        2.8903229999996256
+      ],
+      "zero_difference": 4.455447196960449e-06,
+      "usable": true
+    },
+    {
+      "worlds": 4096,
+      "pairs": 2048,
+      "pair_steps_per_s": 12233,
+      "free_mib": 4681.0,
+      "peak_c": 67.34,
+      "samples": [
+        5.406139600003371,
+        5.357373500009999,
+        5.340074399995501
+      ],
+      "zero_difference": 2.8926879167556763e-06,
+      "usable": true
+    }
+  ],
+  "recommended_worlds": 4096
+}

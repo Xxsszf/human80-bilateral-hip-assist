@@ -1,0 +1,378 @@
+{
+  "phase": "tests complete with exceptions",
+  "completed": [
+    "stair_descent",
+    "rough_terrain",
+    "start_stop",
+    "variable_speed",
+    "backward",
+    "uphill",
+    "downhill"
+  ],
+  "events": [
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "rough_terrain",
+        "4096",
+        "200"
+      ],
+      "rc": 1,
+      "elapsed_s": 11
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "rough_terrain",
+        "2048",
+        "200"
+      ],
+      "rc": 0,
+      "elapsed_s": 594
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "start_stop",
+        "4096",
+        "200"
+      ],
+      "rc": 1,
+      "elapsed_s": 10
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "start_stop",
+        "2048",
+        "200"
+      ],
+      "rc": 0,
+      "elapsed_s": 604
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "variable_speed",
+        "4096",
+        "200"
+      ],
+      "rc": 0,
+      "elapsed_s": 978
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "backward",
+        "4096",
+        "200"
+      ],
+      "rc": 0,
+      "elapsed_s": 1241
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "uphill",
+        "4096",
+        "200"
+      ],
+      "rc": 1,
+      "elapsed_s": 27
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "uphill",
+        "2048",
+        "200"
+      ],
+      "rc": 1,
+      "elapsed_s": 11
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "uphill",
+        "1024",
+        "200"
+      ],
+      "rc": 0,
+      "elapsed_s": 566
+    },
+    {
+      "args": [
+        "runtime.py",
+        "train",
+        "downhill",
+        "4096",
+        "200"
+      ],
+      "rc": 0,
+      "elapsed_s": 1293
+    },
+    {
+      "args": [
+        "shared.py",
+        "clone"
+      ],
+      "rc": 0,
+      "elapsed_s": 1753
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "stair_descent",
+        "4096",
+        "distilled.pt",
+        "cycle_0_0.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 361
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "rough_terrain",
+        "4096",
+        "cycle_0_0.pt",
+        "cycle_0_1.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 354
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "start_stop",
+        "4096",
+        "cycle_0_1.pt",
+        "cycle_0_2.pt",
+        "64"
+      ],
+      "rc": 1,
+      "elapsed_s": 10
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "start_stop",
+        "2048",
+        "cycle_0_1.pt",
+        "cycle_0_2.pt",
+        "64"
+      ],
+      "rc": 1,
+      "elapsed_s": 10
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "start_stop",
+        "1024",
+        "cycle_0_1.pt",
+        "cycle_0_2.pt",
+        "64"
+      ],
+      "rc": 1,
+      "elapsed_s": 9
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "variable_speed",
+        "4096",
+        "cycle_0_1.pt",
+        "cycle_0_3.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 347
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "backward",
+        "4096",
+        "cycle_0_3.pt",
+        "cycle_0_4.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 349
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "uphill",
+        "4096",
+        "cycle_0_4.pt",
+        "cycle_0_5.pt",
+        "64"
+      ],
+      "rc": 1,
+      "elapsed_s": 13
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "uphill",
+        "2048",
+        "cycle_0_4.pt",
+        "cycle_0_5.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 195
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "downhill",
+        "4096",
+        "cycle_0_5.pt",
+        "cycle_0_6.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 350
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "downhill",
+        "4096",
+        "cycle_0_6.pt",
+        "cycle_1_0.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 350
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "uphill",
+        "4096",
+        "cycle_1_0.pt",
+        "cycle_1_1.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 346
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "backward",
+        "4096",
+        "cycle_1_1.pt",
+        "cycle_1_2.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 348
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "variable_speed",
+        "4096",
+        "cycle_1_2.pt",
+        "cycle_1_3.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 347
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "start_stop",
+        "4096",
+        "cycle_1_3.pt",
+        "cycle_1_4.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 348
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "rough_terrain",
+        "4096",
+        "cycle_1_4.pt",
+        "cycle_1_5.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 353
+    },
+    {
+      "args": [
+        "shared.py",
+        "block",
+        "stair_descent",
+        "4096",
+        "cycle_1_5.pt",
+        "cycle_1_6.pt",
+        "64"
+      ],
+      "rc": 0,
+      "elapsed_s": 351
+    },
+    {
+      "args": [
+        "shared.py",
+        "select",
+        "distilled",
+        "cycle_0_6",
+        "cycle_1_6"
+      ],
+      "rc": 0,
+      "elapsed_s": 237
+    },
+    {
+      "args": [
+        "shared.py",
+        "final"
+      ],
+      "rc": 0,
+      "elapsed_s": 502
+    }
+  ],
+  "issues": [
+    "all tiers failed start_stop ['shared.py', 'block']"
+  ],
+  "deadline": "2027-01-01 18:00",
+  "sim_only": true,
+  "updated": "2027-01-01 12:59:16"
+}

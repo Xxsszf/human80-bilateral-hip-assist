@@ -1,0 +1,31 @@
+{
+  "order": [
+    "rough_terrain",
+    "obstacle",
+    "stair_descent",
+    "backward",
+    "start_stop",
+    "variable_speed",
+    "uphill",
+    "downhill"
+  ],
+  "minutes_per_task": 60,
+  "validate_every_seconds": 150,
+  "checkpoint_every_seconds": 45,
+  "seed": 7011,
+  "pass_count": 6,
+  "max_validation_trials": 8,
+  "heldout_trials": 32,
+  "base_policy": "<原始外骨骼仿真依赖>/01_最终训练模型/02_人体肌肉行走策略/best_policy.pt",
+  "transfer_previous_passed": true,
+  "focus": {
+    "rough_terrain": "覆盖所有不等高踏面，抑制落脚漂移",
+    "obstacle": "双脚依次跨杆，禁止碰杆",
+    "stair_descent": "按级下降，控制落脚与下降速度",
+    "backward": "面朝原方向，持续后退",
+    "start_stop": "先起步、中段停稳、再起步、最终停止",
+    "variable_speed": "慢行、加速、再减速",
+    "uphill": "上坡并到达高处平台",
+    "downhill": "下坡并到达低处平台"
+  }
+}

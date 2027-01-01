@@ -1,0 +1,1211 @@
+{
+  "legacy_pass": 12,
+  "extra_pass": 36,
+  "total": 48,
+  "all_pass": true,
+  "peak": 0.0,
+  "worst_tail": 0.0,
+  "simulation_only": true,
+  "cases": [
+    {
+      "id": 1,
+      "spec": {
+        "mass": 4.0,
+        "length": 0.45,
+        "damping": 1.0,
+        "q": [
+          0.0,
+          0.0
+        ],
+        "v": [
+          0.0,
+          0.0
+        ],
+        "delay": 0.0
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 2,
+      "spec": {
+        "mass": 4.0,
+        "length": 0.45,
+        "damping": 1.0,
+        "q": [
+          0.05,
+          -0.05
+        ],
+        "v": [
+          0.0,
+          0.0
+        ],
+        "delay": 0.02
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 3,
+      "spec": {
+        "mass": 2.0,
+        "length": 0.35,
+        "damping": 0.2,
+        "q": [
+          0.05,
+          -0.05
+        ],
+        "v": [
+          0.0,
+          0.0
+        ],
+        "delay": 0.02
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 4,
+      "spec": {
+        "mass": 8.0,
+        "length": 0.55,
+        "damping": 2.0,
+        "q": [
+          0.05,
+          -0.05
+        ],
+        "v": [
+          0.0,
+          0.0
+        ],
+        "delay": 0.02
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 5,
+      "spec": {
+        "mass": 2.5,
+        "length": 0.38,
+        "damping": 0.35,
+        "q": [
+          0.12,
+          -0.08
+        ],
+        "v": [
+          0.2,
+          -0.1
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 6,
+      "spec": {
+        "mass": 7.5,
+        "length": 0.52,
+        "damping": 1.7,
+        "q": [
+          -0.11,
+          0.12
+        ],
+        "v": [
+          -0.15,
+          0.2
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 7,
+      "spec": {
+        "mass": 5.0,
+        "length": 0.48,
+        "damping": 0.7,
+        "q": [
+          0.1,
+          0.0
+        ],
+        "v": [
+          0.25,
+          0.0
+        ],
+        "delay": 0.02
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 8,
+      "spec": {
+        "mass": 3.5,
+        "length": 0.42,
+        "damping": 0.5,
+        "q": [
+          0.08,
+          0.08
+        ],
+        "v": [
+          0.18,
+          0.18
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 9,
+      "spec": {
+        "mass": 2.2,
+        "length": 0.36,
+        "damping": 0.25,
+        "q": [
+          0.1,
+          -0.09
+        ],
+        "v": [
+          0.24,
+          -0.16
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 10,
+      "spec": {
+        "mass": 6.8,
+        "length": 0.51,
+        "damping": 1.4,
+        "q": [
+          -0.13,
+          0.1
+        ],
+        "v": [
+          -0.2,
+          0.22
+        ],
+        "delay": 0.06
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 11,
+      "spec": {
+        "mass": 4.3,
+        "length": 0.43,
+        "damping": 0.4,
+        "q": [
+          0.09,
+          0.0
+        ],
+        "v": [
+          0.28,
+          0.0
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 12,
+      "spec": {
+        "mass": 3.2,
+        "length": 0.41,
+        "damping": 0.6,
+        "q": [
+          0.09,
+          0.09
+        ],
+        "v": [
+          0.22,
+          0.22
+        ],
+        "delay": 0.06
+      },
+      "mode": "steady",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 13,
+      "spec": {
+        "mass": 4.514855550626888,
+        "length": 0.5541793348418326,
+        "damping": 1.6608040956619416,
+        "q": [
+          0.1880981355528469,
+          0.1692155307349373
+        ],
+        "v": [
+          0.43216082377558007,
+          -0.42632953484738056
+        ],
+        "delay": 0.08
+      },
+      "mode": "wobble",
+      "noise": 1.5578297115632769,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 14,
+      "spec": {
+        "mass": 5.23852082676206,
+        "length": 0.5349654048224923,
+        "damping": 1.0323267377300944,
+        "q": [
+          -0.03326091435390008,
+          0.09089143662935487
+        ],
+        "v": [
+          -0.05529739600856859,
+          -0.17718258506229229
+        ],
+        "delay": 0.08
+      },
+      "mode": "steady",
+      "noise": 1.52568989812711,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 15,
+      "spec": {
+        "mass": 7.158617780936024,
+        "length": 0.5553496994023084,
+        "damping": 1.392211917118015,
+        "q": [
+          0.08929001507371373,
+          -0.03915475028414889
+        ],
+        "v": [
+          0.39916689795788163,
+          0.4262313355530969
+        ],
+        "delay": 0.0
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 16,
+      "spec": {
+        "mass": 4.051287886209439,
+        "length": 0.3934513093035227,
+        "damping": 1.1587382990173891,
+        "q": [
+          0.20696787066407055,
+          -0.03769044178955089
+        ],
+        "v": [
+          -0.1091432159060694,
+          -0.03426247920772818
+        ],
+        "delay": 0.02
+      },
+      "mode": "wobble",
+      "noise": 1.3656302071140611,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 17,
+      "spec": {
+        "mass": 3.609061163942317,
+        "length": 0.5496592687488939,
+        "damping": 0.221824921138949,
+        "q": [
+          -0.15866274726148155,
+          0.12343400862791234
+        ],
+        "v": [
+          -0.31308287084612135,
+          0.4642702716307886
+        ],
+        "delay": 0.04
+      },
+      "mode": "wobble",
+      "noise": 1.403245262867177,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 18,
+      "spec": {
+        "mass": 3.05579753709703,
+        "length": 0.5439705257716803,
+        "damping": 1.535429679269667,
+        "q": [
+          -0.16119294978087578,
+          0.21748219157659568
+        ],
+        "v": [
+          0.16627587706271418,
+          0.25432831868804395
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 0.9045986723230308,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 19,
+      "spec": {
+        "mass": 6.884691990143332,
+        "length": 0.3274559783543101,
+        "damping": 0.1775411697560009,
+        "q": [
+          -0.08368282511886099,
+          -0.12569216596698435
+        ],
+        "v": [
+          0.3690019932927645,
+          0.21349000687733088
+        ],
+        "delay": 0.08
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 20,
+      "spec": {
+        "mass": 3.618469622444062,
+        "length": 0.5486539109029662,
+        "damping": 0.1468951167502388,
+        "q": [
+          0.12551442268533816,
+          0.07741466831146607
+        ],
+        "v": [
+          0.30853346497426537,
+          -0.46645414611667413
+        ],
+        "delay": 0.02
+      },
+      "mode": "wobble",
+      "noise": 0.5149796547139753,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 21,
+      "spec": {
+        "mass": 2.3418164575324756,
+        "length": 0.5444387708790737,
+        "damping": 0.46585276360511263,
+        "q": [
+          -0.21798642165540064,
+          0.07229260891103065
+        ],
+        "v": [
+          -0.4728422525932563,
+          0.27029817859553784
+        ],
+        "delay": 0.04
+      },
+      "mode": "wobble",
+      "noise": 1.3966127806630921,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 22,
+      "spec": {
+        "mass": 5.718046174003173,
+        "length": 0.49108337356931275,
+        "damping": 0.9892250046910355,
+        "q": [
+          -0.034259098560286305,
+          -0.0871031058016426
+        ],
+        "v": [
+          0.06452359276399366,
+          -0.10520601435255594
+        ],
+        "delay": 0.08
+      },
+      "mode": "steady",
+      "noise": 1.1407092422019638,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 23,
+      "spec": {
+        "mass": 6.8360245866381195,
+        "length": 0.3432680270346049,
+        "damping": 0.5627100794936424,
+        "q": [
+          -0.05116876155815406,
+          -0.21664067284244556
+        ],
+        "v": [
+          0.4483325283088089,
+          0.24208078106962938
+        ],
+        "delay": 0.04
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 24,
+      "spec": {
+        "mass": 3.595693445102647,
+        "length": 0.519005803043467,
+        "damping": 1.1473888072553495,
+        "q": [
+          -0.10042250468301982,
+          0.05029636493870612
+        ],
+        "v": [
+          -0.2753534611298066,
+          0.31831502734188555
+        ],
+        "delay": 0.02
+      },
+      "mode": "wobble",
+      "noise": 0.9092142999159898,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 25,
+      "spec": {
+        "mass": 4.370742357591253,
+        "length": 0.3281876972249438,
+        "damping": 1.2394498720751073,
+        "q": [
+          -0.027772629847307023,
+          -0.03511462094525339
+        ],
+        "v": [
+          0.1100477274307139,
+          -0.3395618873710138
+        ],
+        "delay": 0.04
+      },
+      "mode": "wobble",
+      "noise": 0.6653880297116956,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 26,
+      "spec": {
+        "mass": 5.83820753215684,
+        "length": 0.4850214516718968,
+        "damping": 1.2454254942176837,
+        "q": [
+          -0.01944647774064509,
+          0.18335735132446637
+        ],
+        "v": [
+          0.13440847998617889,
+          -0.017925076275257912
+        ],
+        "delay": 0.08
+      },
+      "mode": "steady",
+      "noise": 0.8539210944017883,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 27,
+      "spec": {
+        "mass": 7.598658621880807,
+        "length": 0.4871136424581426,
+        "damping": 0.7113971203664373,
+        "q": [
+          -0.18095560227465135,
+          -0.1041592130699522
+        ],
+        "v": [
+          -0.3193581602828821,
+          -0.4291366944241789
+        ],
+        "delay": 0.08
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 28,
+      "spec": {
+        "mass": 7.783649665555054,
+        "length": 0.5204884002083494,
+        "damping": 0.5426641343187812,
+        "q": [
+          -0.1400784943459184,
+          0.20569307257202415
+        ],
+        "v": [
+          -0.21768512585790828,
+          0.46830324236534404
+        ],
+        "delay": 0.0
+      },
+      "mode": "wobble",
+      "noise": 1.269669299354859,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 29,
+      "spec": {
+        "mass": 4.541112276500814,
+        "length": 0.41323762101072703,
+        "damping": 1.4216504791978815,
+        "q": [
+          0.18412146669041554,
+          0.08262265659342236
+        ],
+        "v": [
+          -0.4049505297838122,
+          0.42924026592886244
+        ],
+        "delay": 0.04
+      },
+      "mode": "wobble",
+      "noise": 0.8398551662690019,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 30,
+      "spec": {
+        "mass": 4.580633804228603,
+        "length": 0.43560434112924573,
+        "damping": 1.6544543886056164,
+        "q": [
+          -0.10361462269858389,
+          -0.19669783847265
+        ],
+        "v": [
+          0.10556582469030773,
+          -0.43076136043309504
+        ],
+        "delay": 0.0
+      },
+      "mode": "steady",
+      "noise": 0.645539975046881,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 31,
+      "spec": {
+        "mass": 5.227677274547239,
+        "length": 0.42962832838665854,
+        "damping": 0.5358054114360038,
+        "q": [
+          -0.10638242762222049,
+          0.18526443871110762
+        ],
+        "v": [
+          0.13224456926645212,
+          0.1797792838423532
+        ],
+        "delay": 0.02
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 32,
+      "spec": {
+        "mass": 6.513095591332509,
+        "length": 0.5023288134447191,
+        "damping": 0.42960945933598543,
+        "q": [
+          0.2118287822471692,
+          0.18030610891829382
+        ],
+        "v": [
+          -0.26167512182876085,
+          0.22218616922603884
+        ],
+        "delay": 0.06
+      },
+      "mode": "wobble",
+      "noise": 1.8423805614582616,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 33,
+      "spec": {
+        "mass": 6.126244319023005,
+        "length": 0.3889348585659736,
+        "damping": 0.6582249096262317,
+        "q": [
+          0.13725656093298574,
+          -0.05650781823930215
+        ],
+        "v": [
+          -0.29585863979630317,
+          0.3956899234760459
+        ],
+        "delay": 0.04
+      },
+      "mode": "wobble",
+      "noise": 0.7899221215248153,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 34,
+      "spec": {
+        "mass": 5.102253653130312,
+        "length": 0.3639362404006485,
+        "damping": 0.9601598221484472,
+        "q": [
+          -0.012939139580377457,
+          0.14317990492720797
+        ],
+        "v": [
+          0.33296691610047424,
+          -0.2045995313373809
+        ],
+        "delay": 0.06
+      },
+      "mode": "steady",
+      "noise": 0.6093493691649747,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 35,
+      "spec": {
+        "mass": 4.008989946346168,
+        "length": 0.375554592192802,
+        "damping": 0.8312354246685847,
+        "q": [
+          0.08260966961337188,
+          0.09038664588830067
+        ],
+        "v": [
+          -0.253730247145731,
+          -0.08749667665506916
+        ],
+        "delay": 0.0
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 36,
+      "spec": {
+        "mass": 5.814730672658781,
+        "length": 0.5344274427925281,
+        "damping": 1.2358724802343968,
+        "q": [
+          -0.04816549485765623,
+          -0.1298666177471759
+        ],
+        "v": [
+          0.4438359990969043,
+          0.2277381949551207
+        ],
+        "delay": 0.08
+      },
+      "mode": "wobble",
+      "noise": 1.6670916142813292,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 37,
+      "spec": {
+        "mass": 7.1794094606878565,
+        "length": 0.39644828868596926,
+        "damping": 0.6771358394871895,
+        "q": [
+          0.09727091486608927,
+          -0.08570155392417514
+        ],
+        "v": [
+          0.2731366933313293,
+          -0.11129431140804735
+        ],
+        "delay": 0.0
+      },
+      "mode": "wobble",
+      "noise": 1.7431157169614029,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 38,
+      "spec": {
+        "mass": 5.872493061068852,
+        "length": 0.43703127874631387,
+        "damping": 0.5377295506210937,
+        "q": [
+          0.16803854539282484,
+          0.09763341393989403
+        ],
+        "v": [
+          0.10132221405780661,
+          -0.23311406805635726
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 0.94847667279431,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 39,
+      "spec": {
+        "mass": 3.065307994519845,
+        "length": 0.48604416118963534,
+        "damping": 1.0161357542324914,
+        "q": [
+          -0.1996621827340079,
+          0.018482275251927804
+        ],
+        "v": [
+          0.14647217466585827,
+          -0.46614484103611853
+        ],
+        "delay": 0.02
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 40,
+      "spec": {
+        "mass": 4.816463267340635,
+        "length": 0.45753876827449325,
+        "damping": 0.2962948015150183,
+        "q": [
+          -0.04741659948313484,
+          0.1903187371232363
+        ],
+        "v": [
+          -0.40075999085409786,
+          -0.28829440825485986
+        ],
+        "delay": 0.06
+      },
+      "mode": "wobble",
+      "noise": 0.9734927056610534,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 41,
+      "spec": {
+        "mass": 7.72074834362022,
+        "length": 0.41165710299254343,
+        "damping": 1.6077987275910393,
+        "q": [
+          0.07005804004673641,
+          0.11488047915675456
+        ],
+        "v": [
+          -0.4331164584811092,
+          -0.046110933881506944
+        ],
+        "delay": 0.0
+      },
+      "mode": "wobble",
+      "noise": 1.7330310171295606,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 42,
+      "spec": {
+        "mass": 3.948939059424501,
+        "length": 0.3705251997648046,
+        "damping": 0.7630590507104147,
+        "q": [
+          -0.07517670157438094,
+          -0.004128112783567478
+        ],
+        "v": [
+          0.47049659527333965,
+          0.22719892185264934
+        ],
+        "delay": 0.08
+      },
+      "mode": "steady",
+      "noise": 1.3188864552197035,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 43,
+      "spec": {
+        "mass": 5.694568410906676,
+        "length": 0.37469278849816845,
+        "damping": 1.1917686655540192,
+        "q": [
+          -0.08118744502262926,
+          0.2128563404121551
+        ],
+        "v": [
+          0.10547667140763406,
+          0.39962317090081234
+        ],
+        "delay": 0.02
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 44,
+      "spec": {
+        "mass": 6.215609018430655,
+        "length": 0.37200927782259224,
+        "damping": 1.4624144026458583,
+        "q": [
+          -0.04679679615429497,
+          -0.07365263903246264
+        ],
+        "v": [
+          -0.07623475261024298,
+          0.2794743622681418
+        ],
+        "delay": 0.02
+      },
+      "mode": "wobble",
+      "noise": 1.801358783404011,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 45,
+      "spec": {
+        "mass": 3.321958567790843,
+        "length": 0.32763639798515615,
+        "damping": 1.3231337512080823,
+        "q": [
+          0.12264901917818286,
+          -0.11302023647884607
+        ],
+        "v": [
+          0.3105432412699767,
+          -0.4233457258424808
+        ],
+        "delay": 0.06
+      },
+      "mode": "wobble",
+      "noise": 1.2705448825665768,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 46,
+      "spec": {
+        "mass": 7.486895948201506,
+        "length": 0.4418383323719821,
+        "damping": 0.9280322213820602,
+        "q": [
+          -0.1903404612265438,
+          0.14725002196910894
+        ],
+        "v": [
+          -0.27967214160927334,
+          -0.004613002879373218
+        ],
+        "delay": 0.04
+      },
+      "mode": "steady",
+      "noise": 1.8397359965057787,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 47,
+      "spec": {
+        "mass": 3.5599403906457727,
+        "length": 0.3339443867373954,
+        "damping": 0.710793472063583,
+        "q": [
+          0.013659470736116702,
+          0.01319261358139065
+        ],
+        "v": [
+          -0.3046347744678071,
+          0.032236615787525125
+        ],
+        "delay": 0.02
+      },
+      "mode": "freeze",
+      "noise": 0.0,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    },
+    {
+      "id": 48,
+      "spec": {
+        "mass": 6.370531469307983,
+        "length": 0.3481868769903173,
+        "damping": 1.0460044748022699,
+        "q": [
+          -0.20789826283660282,
+          -0.05503938911535272
+        ],
+        "v": [
+          -0.04061726954866102,
+          0.35104204561173535
+        ],
+        "delay": 0.06
+      },
+      "mode": "wobble",
+      "noise": 0.8578516264048053,
+      "extra_peak_rad": 0.0,
+      "extra_speed_rms": 0.0,
+      "torque_rms": 0.0,
+      "peak_torque": 0.0,
+      "net_work_j": 0.0,
+      "passed": true
+    }
+  ]
+}

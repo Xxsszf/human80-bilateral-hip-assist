@@ -1,0 +1,144 @@
+Waiting for frozen individual candidates
+Independent check stair_descent
+09:33:44 CASE individual_tests/stair_descent 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+09:33:46 PASSIVE individual_tests/stair_descent 12 12 0 0.0
+09:33:53 PASSIVE individual_tests/stair_descent 24 12 12 0.0
+09:34:00 PASSIVE individual_tests/stair_descent 36 12 24 0.0
+09:34:06 PASSIVE individual_tests/stair_descent 48 12 36 0.0
+09:34:08 TRANSITION individual_tests/stair_descent stair_descent 3 3 3 0.1
+09:34:10 TRANSITION individual_tests/stair_descent rough_terrain 6 6 6 0.1
+09:34:12 TRANSITION individual_tests/stair_descent start_stop 9 9 9 0.1
+09:34:14 TRANSITION individual_tests/stair_descent variable_speed 12 12 12 0.1
+09:34:15 TRANSITION individual_tests/stair_descent backward 15 15 15 0.1
+09:34:17 TRANSITION individual_tests/stair_descent uphill 18 18 18 0.1
+09:34:19 TRANSITION individual_tests/stair_descent downhill 21 21 21 0.1
+09:34:21 TRANSITION individual_tests/stair_descent stair_descent 3 3 3 0.1
+09:34:22 TRANSITION individual_tests/stair_descent rough_terrain 6 6 6 0.1
+09:34:24 TRANSITION individual_tests/stair_descent start_stop 9 9 9 0.1
+09:34:26 TRANSITION individual_tests/stair_descent variable_speed 12 12 12 0.12
+09:34:28 TRANSITION individual_tests/stair_descent backward 15 15 15 0.12
+09:34:29 TRANSITION individual_tests/stair_descent uphill 18 18 18 0.12
+09:34:31 TRANSITION individual_tests/stair_descent downhill 21 21 21 0.12
+09:34:31 STABILITY individual_tests/stair_descent {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.12}
+09:34:31 INDIVIDUAL TEST stair_descent {'trials': 32, 'zero_success': 31, 'assisted_success': 32, 'both_complete': 31, 'gait_ok': 25, 'improved': 22, 'active': 31, 'mean_effort_change_pct': -0.9097878988048616, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1321177529780195} {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.12}
+exit stair_descent 0
+Independent check rough_terrain
+09:44:39 CASE individual_tests/rough_terrain 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+09:44:40 PASSIVE individual_tests/rough_terrain 12 12 0 0.0
+09:44:47 PASSIVE individual_tests/rough_terrain 24 12 12 0.0
+09:44:53 PASSIVE individual_tests/rough_terrain 36 12 24 0.0
+09:45:00 PASSIVE individual_tests/rough_terrain 48 12 36 0.0
+09:45:01 TRANSITION individual_tests/rough_terrain stair_descent 3 3 3 0.08
+09:45:03 TRANSITION individual_tests/rough_terrain rough_terrain 5 6 6 0.1
+09:45:05 TRANSITION individual_tests/rough_terrain start_stop 8 9 9 0.1
+09:45:07 TRANSITION individual_tests/rough_terrain variable_speed 11 12 12 0.1
+09:45:08 TRANSITION individual_tests/rough_terrain backward 14 15 15 0.1
+09:45:10 TRANSITION individual_tests/rough_terrain uphill 16 18 18 0.1
+09:45:12 TRANSITION individual_tests/rough_terrain downhill 19 21 21 0.1
+09:45:14 TRANSITION individual_tests/rough_terrain stair_descent 3 3 3 0.1
+09:45:15 TRANSITION individual_tests/rough_terrain rough_terrain 5 6 6 0.12
+09:45:17 TRANSITION individual_tests/rough_terrain start_stop 8 9 9 0.12
+09:45:19 TRANSITION individual_tests/rough_terrain variable_speed 10 12 12 0.12
+09:45:21 TRANSITION individual_tests/rough_terrain backward 13 15 15 0.12
+09:45:22 TRANSITION individual_tests/rough_terrain uphill 16 18 18 0.12
+09:45:24 TRANSITION individual_tests/rough_terrain downhill 19 21 21 0.12
+09:45:24 STABILITY individual_tests/rough_terrain {'passive': 48, 'n': 48, 'switch': 19, 'coast': 19, 'settled': 42, 'latest': 0.12}
+09:45:24 INDIVIDUAL TEST rough_terrain {'trials': 32, 'zero_success': 32, 'assisted_success': 32, 'both_complete': 32, 'gait_ok': 32, 'improved': 32, 'active': 32, 'mean_effort_change_pct': -2.256381937202115, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.7168864017098175} {'passive': 48, 'n': 48, 'switch': 19, 'coast': 19, 'settled': 42, 'latest': 0.12}
+exit rough_terrain 0
+Independent check start_stop
+09:55:07 CASE individual_tests/start_stop 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+09:55:09 PASSIVE individual_tests/start_stop 12 12 0 0.0
+09:55:15 PASSIVE individual_tests/start_stop 24 12 12 0.0
+09:55:22 PASSIVE individual_tests/start_stop 36 12 24 0.0
+09:55:28 PASSIVE individual_tests/start_stop 48 12 36 0.0
+09:55:30 TRANSITION individual_tests/start_stop stair_descent 3 3 3 0.06
+09:55:32 TRANSITION individual_tests/start_stop rough_terrain 6 6 6 0.06
+09:55:34 TRANSITION individual_tests/start_stop start_stop 9 9 9 0.06
+09:55:35 TRANSITION individual_tests/start_stop variable_speed 12 12 12 0.06
+09:55:37 TRANSITION individual_tests/start_stop backward 15 15 15 0.08
+09:55:39 TRANSITION individual_tests/start_stop uphill 18 18 18 0.08
+09:55:40 TRANSITION individual_tests/start_stop downhill 21 21 21 0.08
+09:55:42 TRANSITION individual_tests/start_stop stair_descent 3 3 3 0.08
+09:55:44 TRANSITION individual_tests/start_stop rough_terrain 6 6 6 0.08
+09:55:46 TRANSITION individual_tests/start_stop start_stop 9 9 9 0.08
+09:55:47 TRANSITION individual_tests/start_stop variable_speed 12 12 12 0.1
+09:55:49 TRANSITION individual_tests/start_stop backward 15 15 15 0.1
+09:55:51 TRANSITION individual_tests/start_stop uphill 18 18 18 0.1
+09:55:53 TRANSITION individual_tests/start_stop downhill 21 21 21 0.1
+09:55:53 STABILITY individual_tests/start_stop {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+09:55:53 INDIVIDUAL TEST start_stop {'trials': 32, 'zero_success': 32, 'assisted_success': 32, 'both_complete': 32, 'gait_ok': 32, 'improved': 27, 'active': 32, 'mean_effort_change_pct': -0.350524976863837, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.6717730917170628} {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+exit start_stop 0
+Independent check variable_speed
+10:11:09 CASE individual_tests/variable_speed 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+10:11:11 PASSIVE individual_tests/variable_speed 12 12 0 0.0
+10:11:19 PASSIVE individual_tests/variable_speed 24 12 12 0.0
+10:11:27 PASSIVE individual_tests/variable_speed 36 12 24 0.0
+10:11:34 PASSIVE individual_tests/variable_speed 48 12 36 0.0
+10:11:37 TRANSITION individual_tests/variable_speed stair_descent 3 3 3 0.06
+10:11:39 TRANSITION individual_tests/variable_speed rough_terrain 6 6 6 0.06
+10:11:41 TRANSITION individual_tests/variable_speed start_stop 9 9 9 0.06
+10:11:43 TRANSITION individual_tests/variable_speed variable_speed 12 12 12 0.08
+10:11:45 TRANSITION individual_tests/variable_speed backward 15 15 15 0.08
+10:11:47 TRANSITION individual_tests/variable_speed uphill 18 18 18 0.08
+10:11:49 TRANSITION individual_tests/variable_speed downhill 21 21 21 0.08
+10:11:51 TRANSITION individual_tests/variable_speed stair_descent 3 3 3 0.08
+10:11:53 TRANSITION individual_tests/variable_speed rough_terrain 6 6 6 0.08
+10:11:55 TRANSITION individual_tests/variable_speed start_stop 9 9 9 0.08
+10:11:57 TRANSITION individual_tests/variable_speed variable_speed 12 12 12 0.1
+10:11:59 TRANSITION individual_tests/variable_speed backward 15 15 15 0.1
+10:12:01 TRANSITION individual_tests/variable_speed uphill 18 18 18 0.1
+10:12:03 TRANSITION individual_tests/variable_speed downhill 21 21 21 0.1
+10:12:03 STABILITY individual_tests/variable_speed {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+10:12:03 INDIVIDUAL TEST variable_speed {'trials': 32, 'zero_success': 25, 'assisted_success': 25, 'both_complete': 25, 'gait_ok': 25, 'improved': 19, 'active': 25, 'mean_effort_change_pct': -0.3768150537595325, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.7361180539834178} {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+exit variable_speed 0
+Independent check backward
+10:31:47 CASE individual_tests/backward 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+10:31:49 PASSIVE individual_tests/backward 12 12 0 0.0
+10:31:56 PASSIVE individual_tests/backward 24 12 12 0.0
+10:32:04 PASSIVE individual_tests/backward 36 12 24 0.0
+10:32:11 PASSIVE individual_tests/backward 48 12 36 0.0
+10:32:14 TRANSITION individual_tests/backward stair_descent 3 3 3 0.08
+10:32:16 TRANSITION individual_tests/backward rough_terrain 6 6 6 0.08
+10:32:18 TRANSITION individual_tests/backward start_stop 9 9 9 0.08
+10:32:20 TRANSITION individual_tests/backward variable_speed 12 12 12 0.08
+10:32:22 TRANSITION individual_tests/backward backward 15 15 15 0.08
+10:32:24 TRANSITION individual_tests/backward uphill 18 18 18 0.1
+10:32:26 TRANSITION individual_tests/backward downhill 21 21 21 0.1
+10:32:28 TRANSITION individual_tests/backward stair_descent 3 3 3 0.1
+10:32:30 TRANSITION individual_tests/backward rough_terrain 6 6 6 0.1
+10:32:32 TRANSITION individual_tests/backward start_stop 9 9 9 0.1
+10:32:34 TRANSITION individual_tests/backward variable_speed 12 12 12 0.1
+10:32:36 TRANSITION individual_tests/backward backward 15 15 15 0.1
+10:32:38 TRANSITION individual_tests/backward uphill 18 18 18 0.12
+10:32:40 TRANSITION individual_tests/backward downhill 21 21 21 0.12
+10:32:40 STABILITY individual_tests/backward {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.12}
+10:32:40 INDIVIDUAL TEST backward {'trials': 32, 'zero_success': 27, 'assisted_success': 29, 'both_complete': 27, 'gait_ok': 24, 'improved': 21, 'active': 27, 'mean_effort_change_pct': -1.7167115899723857, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.032154842021913} {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.12}
+exit backward 0
+Independent check uphill
+exit uphill 1
+Independent check uphill
+exit uphill 1
+Independent check downhill
+11:04:13 CASE individual_tests/downhill 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+11:04:15 PASSIVE individual_tests/downhill 12 12 0 0.0
+11:04:21 PASSIVE individual_tests/downhill 24 12 12 0.0
+11:04:28 PASSIVE individual_tests/downhill 36 12 24 0.0
+11:04:35 PASSIVE individual_tests/downhill 48 12 36 0.0
+11:04:37 TRANSITION individual_tests/downhill stair_descent 3 3 3 0.08
+11:04:39 TRANSITION individual_tests/downhill rough_terrain 6 6 6 0.08
+11:04:40 TRANSITION individual_tests/downhill start_stop 9 9 9 0.08
+11:04:42 TRANSITION individual_tests/downhill variable_speed 12 12 12 0.08
+11:04:44 TRANSITION individual_tests/downhill backward 15 15 15 0.08
+11:04:46 TRANSITION individual_tests/downhill uphill 18 18 18 0.1
+11:04:48 TRANSITION individual_tests/downhill downhill 21 21 21 0.1
+11:04:49 TRANSITION individual_tests/downhill stair_descent 3 3 3 0.1
+11:04:51 TRANSITION individual_tests/downhill rough_terrain 6 6 6 0.1
+11:04:53 TRANSITION individual_tests/downhill start_stop 9 9 9 0.1
+11:04:55 TRANSITION individual_tests/downhill variable_speed 12 12 12 0.1
+11:04:56 TRANSITION individual_tests/downhill backward 15 15 15 0.1
+11:04:58 TRANSITION individual_tests/downhill uphill 18 18 18 0.12
+11:05:00 TRANSITION individual_tests/downhill downhill 21 21 21 0.12
+11:05:00 STABILITY individual_tests/downhill {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.12}
+11:05:00 INDIVIDUAL TEST downhill {'trials': 32, 'zero_success': 32, 'assisted_success': 32, 'both_complete': 32, 'gait_ok': 32, 'improved': 32, 'active': 32, 'mean_effort_change_pct': -0.9923015620927952, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.753005304423941, 'numerical_instability': 0, 'zero_numerical_instability': 0} {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.12}
+exit downhill 0
+Independent evaluation ended

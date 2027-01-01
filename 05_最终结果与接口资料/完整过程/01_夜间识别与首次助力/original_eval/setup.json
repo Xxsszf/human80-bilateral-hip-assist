@@ -1,0 +1,51 @@
+{
+  "model": {
+    "method": "original human objects by name; BVH by mesh/body; mass constants recomputed",
+    "restored_fields": [
+      "body_quat",
+      "body_iquat",
+      "geom_pos",
+      "geom_quat",
+      "geom_size",
+      "geom_rgba",
+      "geom_aabb",
+      "geom_rbound",
+      "site_pos",
+      "site_quat",
+      "cam_quat",
+      "qpos0",
+      "qpos_spring",
+      "bvh_aabb"
+    ],
+    "human_mass_kg": 75.22268733494505,
+    "selected_model_mass_kg": 76.58025078694504,
+    "extra_exoskeleton_mass_kg": 1.3575634519999937,
+    "human_only_inverse_weights_copied": false
+  },
+  "columns": [
+    "time_s",
+    "hip_r_rad",
+    "hip_l_rad",
+    "velocity_r_rad_s",
+    "velocity_l_rad_s",
+    "torque_r_nm",
+    "torque_l_nm",
+    "work_r_j",
+    "work_l_j",
+    "activation_sq",
+    "joint_mse",
+    "pelvis_sq",
+    "speed_m_s",
+    "contact_error",
+    "torque_rate_nm_s"
+  ],
+  "hip_qpos": [
+    7,
+    21
+  ],
+  "hip_dofs": [
+    6,
+    20
+  ],
+  "hardware": false
+}

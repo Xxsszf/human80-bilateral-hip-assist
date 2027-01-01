@@ -1,0 +1,67 @@
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 146, in <module>
+    if len(sys.argv)>1 and sys.argv[1]=='train':train(sys.argv[2],*(int(x) for x in sys.argv[3:]))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 50, in train
+    learner,e,diff=s.begin(key,n,OLD)
+                   ^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.00023350678384304047
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 146, in <module>
+    if len(sys.argv)>1 and sys.argv[1]=='train':train(sys.argv[2],*(int(x) for x in sys.argv[3:]))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 50, in train
+    learner,e,diff=s.begin(key,n,OLD)
+                   ^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0016306638717651367
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 146, in <module>
+    if len(sys.argv)>1 and sys.argv[1]=='train':train(sys.argv[2],*(int(x) for x in sys.argv[3:]))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 50, in train
+    learner,e,diff=s.begin(key,n,OLD)
+                   ^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0007395148277282715
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\<USER>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\replay_focus.py", line 31, in video
+    result=backend['encode'](HERE/f'{number:02d}_{keys[k]}_{suffix}_新旧对照.mp4',local(k))
+                                                                                  ^^^^^^^^
+TypeError: clip_frames() missing 1 required positional argument: 'indices'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\replay_focus.py", line 57, in <module>
+    for task in tasks:task.result()
+                      ^^^^^^^^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+TypeError: clip_frames() missing 1 required positional argument: 'indices'
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 147, in <module>
+    if len(sys.argv)>1 and sys.argv[1]=='train':train(sys.argv[2],*(int(x) for x in sys.argv[3:]))
+         ^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\focus.py", line 143, in orchestrate
+    s.put(HERE/'training_and_tests_done.json',dict(models=list(KEYS),actual_finish=time.strftime('%Y-%m-%d %H:%M:%S')))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['D:\\MyoSuite\\.venv\\Scripts\\python.exe', '-B', '-u', 'D:\\MyoSuite\\work\\motion_lab\\hip_stability_20270101\\stair_backward_stability_20270101\\replay_focus.py']' returned non-zero exit status 1.

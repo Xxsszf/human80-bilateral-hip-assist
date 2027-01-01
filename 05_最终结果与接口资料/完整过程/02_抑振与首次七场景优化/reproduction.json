@@ -1,0 +1,321 @@
+[
+  {
+    "case": 9,
+    "spec": {
+      "mass": 2.2,
+      "length": 0.36,
+      "damping": 0.25,
+      "q": [
+        0.1,
+        -0.09
+      ],
+      "v": [
+        0.24,
+        -0.16
+      ],
+      "delay": 0.04
+    },
+    "extra_peak_rad": 0.9767920321724346,
+    "extra_speed_rms": 3.765422933451702,
+    "torque_rms": 1.3190789933748224,
+    "peak_torque": 2.455716609954834,
+    "net_work_j": 43.03490909518641,
+    "passed": false,
+    "frames_enabled": 364,
+    "first_s": 0.66,
+    "classes": {
+      "downhill": 262,
+      "forward": 13,
+      "start": 24,
+      "stair_descent": 65
+    }
+  },
+  {
+    "case": 1,
+    "spec": {
+      "mass": 4.0,
+      "length": 0.45,
+      "damping": 1.0,
+      "q": [
+        0.0,
+        0.0
+      ],
+      "v": [
+        0.0,
+        0.0
+      ],
+      "delay": 0.0
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": 0.0,
+    "torque_rms": 0.0,
+    "peak_torque": 0.0,
+    "net_work_j": 0.0,
+    "passed": true
+  },
+  {
+    "case": 2,
+    "spec": {
+      "mass": 4.0,
+      "length": 0.45,
+      "damping": 1.0,
+      "q": [
+        0.05,
+        -0.05
+      ],
+      "v": [
+        0.0,
+        0.0
+      ],
+      "delay": 0.02
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": 0.0,
+    "torque_rms": 0.0,
+    "peak_torque": 0.0,
+    "net_work_j": 0.0,
+    "passed": true
+  },
+  {
+    "case": 3,
+    "spec": {
+      "mass": 2.0,
+      "length": 0.35,
+      "damping": 0.2,
+      "q": [
+        0.05,
+        -0.05
+      ],
+      "v": [
+        0.0,
+        0.0
+      ],
+      "delay": 0.02
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": -2.1068998334007648e-05,
+    "torque_rms": 0.0,
+    "peak_torque": 0.007850822061300278,
+    "net_work_j": -5.3736466684765446e-05,
+    "passed": true
+  },
+  {
+    "case": 4,
+    "spec": {
+      "mass": 8.0,
+      "length": 0.55,
+      "damping": 2.0,
+      "q": [
+        0.05,
+        -0.05
+      ],
+      "v": [
+        0.0,
+        0.0
+      ],
+      "delay": 0.02
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": 0.0,
+    "torque_rms": 0.0,
+    "peak_torque": 0.0,
+    "net_work_j": 0.0,
+    "passed": true
+  },
+  {
+    "case": 5,
+    "spec": {
+      "mass": 2.5,
+      "length": 0.38,
+      "damping": 0.35,
+      "q": [
+        0.12,
+        -0.08
+      ],
+      "v": [
+        0.2,
+        -0.1
+      ],
+      "delay": 0.04
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": 0.0002023847245344471,
+    "torque_rms": 0.0,
+    "peak_torque": 0.15969163179397583,
+    "net_work_j": 0.0034135646589459334,
+    "passed": true,
+    "frames_enabled": 55,
+    "first_s": 0.66,
+    "classes": {
+      "downhill": 55
+    }
+  },
+  {
+    "case": 6,
+    "spec": {
+      "mass": 7.5,
+      "length": 0.52,
+      "damping": 1.7,
+      "q": [
+        -0.11,
+        0.12
+      ],
+      "v": [
+        -0.15,
+        0.2
+      ],
+      "delay": 0.04
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": 3.9174886099261675e-05,
+    "torque_rms": 0.0,
+    "peak_torque": 0.23662734031677246,
+    "net_work_j": 0.008813478650622139,
+    "passed": true,
+    "frames_enabled": 32,
+    "first_s": 0.66,
+    "classes": {
+      "downhill": 32
+    }
+  },
+  {
+    "case": 7,
+    "spec": {
+      "mass": 5.0,
+      "length": 0.48,
+      "damping": 0.7,
+      "q": [
+        0.1,
+        0.0
+      ],
+      "v": [
+        0.25,
+        0.0
+      ],
+      "delay": 0.02
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": -0.0006530493077500691,
+    "torque_rms": 0.0,
+    "peak_torque": 0.19976328313350677,
+    "net_work_j": -0.009647206019944047,
+    "passed": true,
+    "frames_enabled": 31,
+    "first_s": 0.64,
+    "classes": {
+      "downhill": 31
+    }
+  },
+  {
+    "case": 8,
+    "spec": {
+      "mass": 3.5,
+      "length": 0.42,
+      "damping": 0.5,
+      "q": [
+        0.08,
+        0.08
+      ],
+      "v": [
+        0.18,
+        0.18
+      ],
+      "delay": 0.04
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": -0.0001929812366956397,
+    "torque_rms": 0.0,
+    "peak_torque": 0.0823327973484993,
+    "net_work_j": -0.0041032005922839,
+    "passed": true,
+    "frames_enabled": 26,
+    "first_s": 0.66,
+    "classes": {
+      "downhill": 26
+    }
+  },
+  {
+    "case": 10,
+    "spec": {
+      "mass": 6.8,
+      "length": 0.51,
+      "damping": 1.4,
+      "q": [
+        -0.13,
+        0.1
+      ],
+      "v": [
+        -0.2,
+        0.22
+      ],
+      "delay": 0.06
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": 0.00011789070151481255,
+    "torque_rms": 0.0,
+    "peak_torque": 0.27915430068969727,
+    "net_work_j": 0.020259237488415148,
+    "passed": true,
+    "frames_enabled": 54,
+    "first_s": 0.68,
+    "classes": {
+      "downhill": 54
+    }
+  },
+  {
+    "case": 11,
+    "spec": {
+      "mass": 4.3,
+      "length": 0.43,
+      "damping": 0.4,
+      "q": [
+        0.09,
+        0.0
+      ],
+      "v": [
+        0.28,
+        0.0
+      ],
+      "delay": 0.04
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": -0.001781210842405468,
+    "torque_rms": 0.0,
+    "peak_torque": 0.26484179496765137,
+    "net_work_j": -0.010141000509364135,
+    "passed": true,
+    "frames_enabled": 30,
+    "first_s": 0.66,
+    "classes": {
+      "downhill": 30
+    }
+  },
+  {
+    "case": 12,
+    "spec": {
+      "mass": 3.2,
+      "length": 0.41,
+      "damping": 0.6,
+      "q": [
+        0.09,
+        0.09
+      ],
+      "v": [
+        0.22,
+        0.22
+      ],
+      "delay": 0.06
+    },
+    "extra_peak_rad": 0.0,
+    "extra_speed_rms": -2.5647810332756537e-05,
+    "torque_rms": 0.0,
+    "peak_torque": 0.07121036946773529,
+    "net_work_j": -0.001976343276894534,
+    "passed": true,
+    "frames_enabled": 23,
+    "first_s": 0.68,
+    "classes": {
+      "downhill": 23
+    }
+  }
+]

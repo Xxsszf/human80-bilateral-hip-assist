@@ -1,0 +1,139 @@
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\runtime.py", line 31, in <module>
+    with exclusive():train(sys.argv[2],int(sys.argv[3]),int(sys.argv[4]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.00042224302887916565
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\runtime.py", line 31, in <module>
+    with exclusive():train(sys.argv[2],int(sys.argv[3]),int(sys.argv[4]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.00011358782649040222
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\runtime.py", line 31, in <module>
+    with exclusive():train(sys.argv[2],int(sys.argv[3]),int(sys.argv[4]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0004088878631591797
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\runtime.py", line 31, in <module>
+    with exclusive():train(sys.argv[2],int(sys.argv[3]),int(sys.argv[4]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0011577606201171875
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 35, in <module>
+    if __name__=='__main__':launch(*sys.argv[1:])
+                            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 34, in launch
+    refine.train(key,int(worlds),int(iterations))
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0014053285121917725
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 35, in <module>
+    if __name__=='__main__':launch(*sys.argv[1:])
+                            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 34, in launch
+    refine.train(key,int(worlds),int(iterations))
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0011980235576629639
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 35, in <module>
+    if __name__=='__main__':launch(*sys.argv[1:])
+                            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 34, in launch
+    refine.train(key,int(worlds),int(iterations))
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.000408858060836792
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 38, in <module>
+    if __name__=='__main__':launch(*sys.argv[1:])
+                            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\targeted.py", line 37, in launch
+    refine.train(key,int(worlds),int(iterations))
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 32, in train
+    l,e,diff=begin(key,n,src)
+             ^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0009316205978393555
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 245, in <module>
+    with exclusive():block(sys.argv[2],int(sys.argv[3]),POOL/sys.argv[4],POOL/sys.argv[5],int(sys.argv[6]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 76, in block
+    agent,e,diff=begin(key,n,source)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.00011358596384525299
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 245, in <module>
+    with exclusive():block(sys.argv[2],int(sys.argv[3]),POOL/sys.argv[4],POOL/sys.argv[5],int(sys.argv[6]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 76, in block
+    agent,e,diff=begin(key,n,source)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.00011327303946018219
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 245, in <module>
+    with exclusive():block(sys.argv[2],int(sys.argv[3]),POOL/sys.argv[4],POOL/sys.argv[5],int(sys.argv[6]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 76, in block
+    agent,e,diff=begin(key,n,source)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\refine.py", line 24, in begin
+    if not np.isfinite(diff) or diff>1e-4:raise RuntimeError('baseline mismatch '+str(diff))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: baseline mismatch 0.0002644956111907959
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 261, in <module>
+    with exclusive():block(sys.argv[2],int(sys.argv[3]),POOL/sys.argv[4],POOL/sys.argv[5],int(sys.argv[6]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 92, in block
+    agent,e,diff=begin_paired_block(key,n,source)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_stability_20270101\shared.py", line 90, in begin_paired_block
+    raise RuntimeError(f'baseline preflight failed all seeds for {key} at {worlds} worlds')
+RuntimeError: baseline preflight failed all seeds for uphill at 4096 worlds

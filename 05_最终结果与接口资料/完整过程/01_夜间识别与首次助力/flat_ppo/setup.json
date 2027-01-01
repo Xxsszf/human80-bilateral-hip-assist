@@ -1,0 +1,36 @@
+{
+  "task": "flat and passive",
+  "hz": 50,
+  "history_ms": 400,
+  "outputs": [
+    "hip_flexion_r",
+    "hip_flexion_l"
+  ],
+  "train": [
+    0.0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875
+  ],
+  "val": [
+    0.0625,
+    0.3125,
+    0.5625,
+    0.8125
+  ],
+  "report_only": [
+    0.1875,
+    0.4375,
+    0.6875,
+    0.9375
+  ],
+  "hardware": false,
+  "source_sha256": "d0a9161256a6a7b123f853f544061fea328127faa313fcf4b90a6055c1f297c9",
+  "ranking": "quiet,passive,completed,gait,original gates,timing,lower activation,lower timing error",
+  "reward": "original walking terms plus paired muscle effort with speed penalty; original passive and quiet losses",
+  "warning": "Simulation research only. Original eligibility checks retained. No firmware or hardware."
+}

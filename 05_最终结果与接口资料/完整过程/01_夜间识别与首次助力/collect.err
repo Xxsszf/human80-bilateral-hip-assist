@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\collect.py", line 43, in <module>
+    try:main()
+        ^^^^^^
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\collect.py", line 39, in main
+    put(DATA/'status.json',dict(episodes_per_task=j+1,results=stats,updated=time.strftime('%Y-%m-%d %H:%M:%S')))
+  File "D:\MyoSuite\work\motion_lab\hip_assist_20261231\context_hip.py", line 14, in put
+    tmp.replace(path)
+  File "C:\Users\<USER>\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1376, in replace
+    os.replace(self, target)
+PermissionError: [WinError 5] 拒绝访问。: 'D:\\MyoSuite\\work\\motion_lab\\hip_assist_20261231\\data\\status.json.part' -> 'D:\\MyoSuite\\work\\motion_lab\\hip_assist_20261231\\data\\status.json'

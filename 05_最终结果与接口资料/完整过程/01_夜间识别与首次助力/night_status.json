@@ -1,0 +1,518 @@
+{
+  "tasks": [
+    "start_stop",
+    "variable_speed",
+    "uphill",
+    "downhill",
+    "stair_descent",
+    "backward",
+    "rough_terrain"
+  ],
+  "end": "2027-01-01 08:00 Asia/Shanghai",
+  "sim_only": true,
+  "commands": [
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "start_stop",
+        "500",
+        "4096",
+        "2200",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 1273
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "variable_speed",
+        "500",
+        "4096",
+        "2200",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 1673
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "uphill",
+        "500",
+        "4096",
+        "2200",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 1892
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "downhill",
+        "500",
+        "4096",
+        "2200",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 2243
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "stair_descent",
+        "500",
+        "4096",
+        "2200",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 2240
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "backward",
+        "500",
+        "4096",
+        "2200",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 2089
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "rough_terrain",
+        "500",
+        "4096",
+        "2200",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 2242
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "start_stop",
+        "500",
+        "4096",
+        "1000",
+        "retry",
+        "assist\\special\\start_stop\\candidate.pt"
+      ],
+      "exit": 0,
+      "seconds": 1046
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "train",
+        "rough_terrain",
+        "500",
+        "4096",
+        "1000",
+        "retry"
+      ],
+      "exit": 0,
+      "seconds": 1046
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "distill",
+        "500",
+        "variable_speed",
+        "uphill",
+        "downhill",
+        "stair_descent",
+        "backward",
+        "start_stop"
+      ],
+      "exit": 0,
+      "seconds": 91
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "variable_speed",
+        "4096",
+        "560",
+        "distilled.pt",
+        "round0_0.pt"
+      ],
+      "exit": 0,
+      "seconds": 571
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "uphill",
+        "4096",
+        "560",
+        "round0_0.pt",
+        "round0_1.pt"
+      ],
+      "exit": 0,
+      "seconds": 569
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "downhill",
+        "4096",
+        "560",
+        "round0_1.pt",
+        "round0_2.pt"
+      ],
+      "exit": 0,
+      "seconds": 570
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "stair_descent",
+        "4096",
+        "560",
+        "round0_2.pt",
+        "round0_3.pt"
+      ],
+      "exit": 0,
+      "seconds": 571
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "backward",
+        "4096",
+        "560",
+        "round0_3.pt",
+        "round0_4.pt"
+      ],
+      "exit": 0,
+      "seconds": 573
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "start_stop",
+        "4096",
+        "560",
+        "round0_4.pt",
+        "round0_5.pt"
+      ],
+      "exit": 0,
+      "seconds": 573
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "start_stop",
+        "4096",
+        "560",
+        "round0_5.pt",
+        "round1_0.pt"
+      ],
+      "exit": 0,
+      "seconds": 572
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "backward",
+        "4096",
+        "560",
+        "round1_0.pt",
+        "round1_1.pt"
+      ],
+      "exit": 0,
+      "seconds": 574
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "stair_descent",
+        "4096",
+        "560",
+        "round1_1.pt",
+        "round1_2.pt"
+      ],
+      "exit": 0,
+      "seconds": 572
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "downhill",
+        "4096",
+        "560",
+        "round1_2.pt",
+        "round1_3.pt"
+      ],
+      "exit": 0,
+      "seconds": 570
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "uphill",
+        "4096",
+        "560",
+        "round1_3.pt",
+        "round1_4.pt"
+      ],
+      "exit": 0,
+      "seconds": 571
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "block",
+        "500",
+        "variable_speed",
+        "4096",
+        "560",
+        "round1_4.pt",
+        "round1_5.pt"
+      ],
+      "exit": 0,
+      "seconds": 571
+    },
+    {
+      "cmd": [
+        "joint.py",
+        "select",
+        "500",
+        "distilled.pt",
+        "round0_5.pt",
+        "round1_5.pt"
+      ],
+      "exit": 0,
+      "seconds": 210
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "start_stop",
+        "500",
+        "assist\\retry\\start_stop\\candidate.pt",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 97
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "start_stop",
+        "500",
+        "assist\\unified\\candidate.pt",
+        "joint"
+      ],
+      "exit": 0,
+      "seconds": 97
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "variable_speed",
+        "500",
+        "assist\\special\\variable_speed\\candidate.pt",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 87
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "variable_speed",
+        "500",
+        "assist\\unified\\candidate.pt",
+        "joint"
+      ],
+      "exit": 0,
+      "seconds": 86
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "uphill",
+        "500",
+        "assist\\special\\uphill\\candidate.pt",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 91
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "uphill",
+        "500",
+        "assist\\unified\\candidate.pt",
+        "joint"
+      ],
+      "exit": 0,
+      "seconds": 90
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "downhill",
+        "500",
+        "assist\\special\\downhill\\candidate.pt",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 90
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "downhill",
+        "500",
+        "assist\\unified\\candidate.pt",
+        "joint"
+      ],
+      "exit": 0,
+      "seconds": 90
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "stair_descent",
+        "500",
+        "assist\\special\\stair_descent\\candidate.pt",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 81
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "stair_descent",
+        "500",
+        "assist\\unified\\candidate.pt",
+        "joint"
+      ],
+      "exit": 0,
+      "seconds": 81
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "backward",
+        "500",
+        "assist\\special\\backward\\candidate.pt",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 74
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "backward",
+        "500",
+        "assist\\unified\\candidate.pt",
+        "joint"
+      ],
+      "exit": 0,
+      "seconds": 73
+    },
+    {
+      "cmd": [
+        "specialist.py",
+        "test",
+        "rough_terrain",
+        "500",
+        "assist\\special\\rough_terrain\\candidate.pt",
+        "special"
+      ],
+      "exit": 0,
+      "seconds": 91
+    }
+  ],
+  "stage": "queue complete",
+  "updated": "2027-01-01 06:31:03",
+  "tiers": [
+    4096,
+    2048,
+    1024
+  ],
+  "sensor_model": 500,
+  "specialists": [
+    "start_stop",
+    "variable_speed",
+    "uphill",
+    "downhill",
+    "stair_descent",
+    "backward",
+    "rough_terrain"
+  ],
+  "eligible": [
+    "variable_speed",
+    "uphill",
+    "downhill",
+    "stair_descent",
+    "backward",
+    "start_stop"
+  ],
+  "sources": {
+    "start_stop": "retry",
+    "variable_speed": "special",
+    "uphill": "special",
+    "downhill": "special",
+    "stair_descent": "special",
+    "backward": "special",
+    "rough_terrain": "special"
+  }
+}

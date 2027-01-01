@@ -1,0 +1,428 @@
+14:25:34 PHASE seven-scene distillation {}
+14:25:57 TEACHER stair_descent D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\stair_descent\candidate.pt 6631
+14:26:21 TEACHER rough_terrain D:\MyoSuite\work\motion_lab\hip_stability_20270101\joint\candidate.pt 7892
+14:26:47 TEACHER start_stop D:\MyoSuite\work\motion_lab\hip_stability_20270101\joint\candidate.pt 8740
+14:27:10 TEACHER variable_speed D:\MyoSuite\work\motion_lab\hip_stability_20270101\joint\candidate.pt 6739
+14:27:30 TEACHER backward D:\MyoSuite\work\motion_lab\hip_stability_20270101\stair_backward_stability_20270101\backward\candidate.pt 5804
+14:27:54 TEACHER uphill D:\MyoSuite\work\motion_lab\hip_stability_20270101\joint\candidate.pt 7988
+14:28:18 TEACHER downhill D:\MyoSuite\work\motion_lab\hip_stability_20270101\joint\candidate.pt 7988
+14:28:22 DISTILLED 16
+14:28:24 DISTILLED 32
+14:28:26 DISTILLED 48
+14:28:26 PHASE paired PPO {'motion': 'stair_descent', 'block': 1}
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 13.01 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 2.87 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 5.17 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 5.68 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 5.12 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 2.17 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 2.68 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 2.46 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 4.71 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 3.75 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 2.36 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 2.46 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 2.62 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 4.03 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 3.64 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 4.01 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 5.89 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 2.75 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 2.29 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 4.21 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 2.22 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 4.59 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 2.35 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 2.29 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 2.46 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 2.64 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 2.09 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 2.03 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.89 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 2.20 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.95 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 4.89 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 2.45 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 3.00 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 2.82 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 2.28 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 2.29 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 2.32 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 5.08 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 2.75 ms  (cached)
+14:28:36 PRECHECK 4096 2.992618829011917e-05 0
+14:28:36 READY stair_descent 4096 distilled_48.pt zero mismatch 2.992618829011917e-05
+14:28:42 SHARED stair_descent 1 65536 10179 44.66
+14:29:22 SHARED stair_descent 8 524288 11307 56.88
+14:30:08 SHARED stair_descent 16 1048576 11402 64.06
+14:30:54 SHARED stair_descent 24 1572864 11421 63.62
+14:30:55 PHASE paired PPO {'motion': 'backward', 'block': 2}
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.60 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.34 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 2.99 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 2.86 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 1.91 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.48 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 1.70 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 1.17 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 1.19 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.61 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.14 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.93 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 1.15 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 2.08 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.42 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.35 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 3.60 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.04 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.12 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 2.99 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.58 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 2.61 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 1.08 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.23 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.10 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.30 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.13 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.40 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.03 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.32 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.27 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 2.86 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.80 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.75 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.16 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.13 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.37 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.16 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 3.01 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.43 ms  (cached)
+14:31:04 PRECHECK 4096 2.7311034500598907e-05 0
+14:31:04 READY backward 4096 joint_1.pt zero mismatch 2.7311034500598907e-05
+14:31:10 SHARED backward 1 65536 10596 52.84
+14:31:50 SHARED backward 8 524288 11512 57.59
+14:32:35 SHARED backward 16 1048576 11550 60.09
+14:33:20 SHARED backward 24 1572864 11559 60.03
+14:33:21 PHASE paired PPO {'motion': 'stair_descent', 'block': 3}
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.54 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.30 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 3.12 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 2.83 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 1.89 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.79 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 1.32 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 1.26 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 1.22 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.65 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.16 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.23 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 1.17 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 2.03 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.35 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.36 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 3.66 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.09 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.08 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 2.59 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.21 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 2.64 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 1.12 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.31 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.06 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.83 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.08 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.02 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 1.14 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.06 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.01 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 2.88 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.40 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.50 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.78 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.20 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.08 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.15 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 2.99 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.16 ms  (cached)
+14:33:30 PRECHECK 4096 2.9913149774074554e-05 0
+14:33:30 READY stair_descent 4096 joint_2.pt zero mismatch 2.9913149774074554e-05
+14:33:36 SHARED stair_descent 1 65536 10834 54.47
+14:34:15 SHARED stair_descent 8 524288 11712 62.34
+14:35:00 SHARED stair_descent 16 1048576 11701 60.88
+14:35:45 SHARED stair_descent 24 1572864 11646 65.16
+14:35:47 PHASE paired PPO {'motion': 'backward', 'block': 4}
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 5.97 ms  (cached)
+Module _nxn_broadphase__locals__kernel_a26ef6bb a26ef6b load on device 'cuda:0' took 1.38 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f d7584d9 load on device 'cuda:0' took 3.17 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7584d9f 553f562 load on device 'cuda:0' took 2.73 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_a6ff75ac a6ff75a load on device 'cuda:0' took 1.92 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 1.33 ms  (cached)
+Module _equality_joint__locals__kernel_32baa7df 32baa7d load on device 'cuda:0' took 2.01 ms  (cached)
+Module _friction_dof__locals__kernel_2e2ce44d 2e2ce44 load on device 'cuda:0' took 1.26 ms  (cached)
+Module _friction_tendon__locals__kernel_3ac12b89 3ac12b8 load on device 'cuda:0' took 1.27 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_8c5e6a37 8c5e6a3 load on device 'cuda:0' took 1.73 ms  (cached)
+Module _efc_contact_init__locals__kernel_874cd3d2 874cd3d load on device 'cuda:0' took 1.75 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_94ff3e9b 94ff3e9 load on device 'cuda:0' took 1.08 ms  (cached)
+Module _efc_contact_update__locals__kernel_2b69038e 2b69038 load on device 'cuda:0' took 1.14 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 1.97 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 2.48 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 2.26 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 3.71 ms  (cached)
+Module _qfrc_smooth__locals__kernel_a0589e4a a0589e4 load on device 'cuda:0' took 1.11 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 1.15 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_f3457e33 791df67 load on device 'cuda:0' took 2.76 ms  (cached)
+Module _solve_init_dof__locals__kernel_26798d85 26798d8 load on device 'cuda:0' took 1.08 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 2.72 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_384aa42f 384aa42 load on device 'cuda:0' took 1.08 ms  (cached)
+Module mul_m_kernel__locals___mul_m_f3f11b5e f3f11b5 load on device 'cuda:0' took 1.23 ms  (cached)
+Module _update_constraint_efc__locals__kernel_31d79195 31d7919 load on device 'cuda:0' took 1.40 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9af4c6f4 9af4c6f load on device 'cuda:0' took 1.23 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d6d7013b d6d7013 load on device 'cuda:0' took 1.09 ms  (cached)
+Module _update_gradient_grad__locals__kernel_d2183144 d218314 load on device 'cuda:0' took 1.04 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_049d4912 049d491 load on device 'cuda:0' took 0.99 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 3a92e00 load on device 'cuda:0' took 1.26 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_3a92e000 886257f load on device 'cuda:0' took 1.13 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_f6785cf4 735a13d load on device 'cuda:0' took 2.71 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_4e2ca1a3 4e2ca1a load on device 'cuda:0' took 1.11 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_c20a90ad 06e2cb7 load on device 'cuda:0' took 1.82 ms  (cached)
+Module _update_constraint_efc__locals__kernel_aca0c946 aca0c94 load on device 'cuda:0' took 1.37 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_a84d298f a84d298 load on device 'cuda:0' took 1.17 ms  (cached)
+Module _update_gradient_grad__locals__kernel_b42a0fee b42a0fe load on device 'cuda:0' took 1.46 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_0d65bb84 0d65bb8 load on device 'cuda:0' took 1.18 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_8bdb28ec e3606c2 load on device 'cuda:0' took 3.24 ms  (cached)
+Module _next_time_builder__locals___next_time_ca7f38df ca7f38d load on device 'cuda:0' took 1.26 ms  (cached)
+14:35:56 PRECHECK 4096 9.44826751947403e-06 0
+14:35:56 READY backward 4096 joint_3.pt zero mismatch 9.44826751947403e-06
+14:36:02 SHARED backward 1 65536 10731 53.47
+14:36:41 SHARED backward 8 524288 11556 65.25
+14:37:26 SHARED backward 16 1048576 11612 62.19
+14:38:11 SHARED backward 24 1572864 11604 60.72
+14:38:12 PHASE validation selection {}
+14:38:18 CASE unified_focus_20270101/ranking/prior_unified 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:38:19 PASSIVE unified_focus_20270101/ranking/prior_unified 12 12 0 0.0
+14:38:27 PASSIVE unified_focus_20270101/ranking/prior_unified 24 12 12 0.0
+14:38:34 PASSIVE unified_focus_20270101/ranking/prior_unified 36 12 24 0.0
+14:38:41 PASSIVE unified_focus_20270101/ranking/prior_unified 48 12 36 0.0
+14:38:43 TRANSITION unified_focus_20270101/ranking/prior_unified stair_descent 3 3 3 0.1
+14:38:45 TRANSITION unified_focus_20270101/ranking/prior_unified rough_terrain 6 6 6 0.1
+14:38:47 TRANSITION unified_focus_20270101/ranking/prior_unified start_stop 9 9 9 0.1
+14:38:49 TRANSITION unified_focus_20270101/ranking/prior_unified variable_speed 12 12 12 0.1
+14:38:51 TRANSITION unified_focus_20270101/ranking/prior_unified backward 15 15 15 0.1
+14:38:53 TRANSITION unified_focus_20270101/ranking/prior_unified uphill 18 18 18 0.1
+14:38:55 TRANSITION unified_focus_20270101/ranking/prior_unified downhill 21 21 21 0.1
+14:38:57 TRANSITION unified_focus_20270101/ranking/prior_unified stair_descent 3 3 3 0.1
+14:38:59 TRANSITION unified_focus_20270101/ranking/prior_unified rough_terrain 6 6 6 0.1
+14:39:00 TRANSITION unified_focus_20270101/ranking/prior_unified start_stop 9 9 9 0.1
+14:39:02 TRANSITION unified_focus_20270101/ranking/prior_unified variable_speed 12 12 12 0.1
+14:39:04 TRANSITION unified_focus_20270101/ranking/prior_unified backward 15 15 15 0.1
+14:39:06 TRANSITION unified_focus_20270101/ranking/prior_unified uphill 18 18 18 0.1
+14:39:08 TRANSITION unified_focus_20270101/ranking/prior_unified downhill 21 21 21 0.1
+14:39:08 STABILITY unified_focus_20270101/ranking/prior_unified {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+14:39:19 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 4, 'improved': 4, 'active': 7, 'mean_effort_change_pct': -1.9638801649079447, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2515593382675512, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:39:30 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.3898079766859148, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1789966576530837, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:39:45 WALK rough_terrain clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.751879250448765, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.3126483454278286, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:40:00 WALK rough_terrain delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.672076111603374, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2859933509294235, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:40:16 WALK start_stop clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 6, 'improved': 5, 'active': 8, 'mean_effort_change_pct': -0.23318061854611105, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9942023180491575, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:40:33 WALK start_stop delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 6, 'improved': 4, 'active': 8, 'mean_effort_change_pct': -0.01558621602022886, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9028064207549404, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:40:48 WALK variable_speed clean {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -1.1968655041486105, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1000238187083275, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:41:03 WALK variable_speed delay {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.7140744102933138, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0682433743558604, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:41:15 WALK backward clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 4, 'active': 7, 'mean_effort_change_pct': -1.3742754212036066, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9583361242477837, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:41:27 WALK backward delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -0.6963093156274303, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.883435491456522, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:41:44 WALK uphill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.2304206053612559, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1916917261336546, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:41:59 WALK uphill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.1732941002579655, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1478861010501955, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:42:12 WALK downhill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.9466603093882073, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.517208713784187, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:42:24 WALK downhill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.8661779388766457, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.4828109688547766, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:42:24 UNIFIED RANK prior_unified [1, 0, 2, 0, 4, 24, -0.3135, 96, 104, 15.224488]
+14:42:29 CASE unified_focus_20270101/ranking/distilled_16 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:42:31 PASSIVE unified_focus_20270101/ranking/distilled_16 12 12 0 0.0
+14:42:38 PASSIVE unified_focus_20270101/ranking/distilled_16 24 12 12 0.0
+14:42:45 PASSIVE unified_focus_20270101/ranking/distilled_16 36 12 24 0.0
+14:42:52 PASSIVE unified_focus_20270101/ranking/distilled_16 48 12 36 0.0
+14:42:54 TRANSITION unified_focus_20270101/ranking/distilled_16 stair_descent 3 3 3 0.1
+14:42:56 TRANSITION unified_focus_20270101/ranking/distilled_16 rough_terrain 6 6 6 0.1
+14:42:58 TRANSITION unified_focus_20270101/ranking/distilled_16 start_stop 9 9 9 0.1
+14:43:00 TRANSITION unified_focus_20270101/ranking/distilled_16 variable_speed 12 12 12 0.1
+14:43:02 TRANSITION unified_focus_20270101/ranking/distilled_16 backward 15 15 15 0.1
+14:43:04 TRANSITION unified_focus_20270101/ranking/distilled_16 uphill 18 18 18 0.1
+14:43:06 TRANSITION unified_focus_20270101/ranking/distilled_16 downhill 21 21 21 0.1
+14:43:08 TRANSITION unified_focus_20270101/ranking/distilled_16 stair_descent 3 3 3 0.1
+14:43:10 TRANSITION unified_focus_20270101/ranking/distilled_16 rough_terrain 6 6 6 0.1
+14:43:12 TRANSITION unified_focus_20270101/ranking/distilled_16 start_stop 9 9 9 0.1
+14:43:14 TRANSITION unified_focus_20270101/ranking/distilled_16 variable_speed 12 12 12 0.1
+14:43:16 TRANSITION unified_focus_20270101/ranking/distilled_16 backward 15 15 15 0.1
+14:43:18 TRANSITION unified_focus_20270101/ranking/distilled_16 uphill 18 18 18 0.1
+14:43:20 TRANSITION unified_focus_20270101/ranking/distilled_16 downhill 21 21 21 0.1
+14:43:20 STABILITY unified_focus_20270101/ranking/distilled_16 {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+14:43:31 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.2483778641873857, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2044538231729904, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:43:42 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -1.225191420099636, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1505050690859457, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:43:56 WALK rough_terrain clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.7425202710951562, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.3014762059580556, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:44:08 WALK rough_terrain delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.674437153598407, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.282730566643805, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:44:22 WALK start_stop clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 7, 'improved': 6, 'active': 8, 'mean_effort_change_pct': -0.25841668224039216, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9687863322618935, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:44:35 WALK start_stop delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 7, 'improved': 3, 'active': 8, 'mean_effort_change_pct': 0.0853712256303013, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.8957214582312658, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:44:46 WALK variable_speed clean {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.8434012590309662, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0940934980201218, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:44:58 WALK variable_speed delay {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.6744085287919347, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0727581393865866, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:45:07 WALK backward clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.568658401079351, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9351962956267296, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:45:17 WALK backward delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.1183748226888581, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.8988373209215932, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:45:31 WALK uphill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.2407344242673117, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.18664406728266, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:45:43 WALK uphill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.1740366339411197, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1326882010313872, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:45:55 WALK downhill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.9212241995800243, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.4994181964098994, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:46:07 WALK downhill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.8658269790280684, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.4866733582336593, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:46:07 UNIFIED RANK distilled_16 [1, 0, 1, 0, 7, 28, -1.625, 102, 104, 14.470237]
+14:46:13 CASE unified_focus_20270101/ranking/distilled_48 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:46:15 PASSIVE unified_focus_20270101/ranking/distilled_48 12 12 0 0.0
+14:46:22 PASSIVE unified_focus_20270101/ranking/distilled_48 24 12 12 0.0
+14:46:29 PASSIVE unified_focus_20270101/ranking/distilled_48 36 12 24 0.0
+14:46:36 PASSIVE unified_focus_20270101/ranking/distilled_48 48 12 36 0.0
+14:46:38 TRANSITION unified_focus_20270101/ranking/distilled_48 stair_descent 3 3 3 0.1
+14:46:40 TRANSITION unified_focus_20270101/ranking/distilled_48 rough_terrain 6 6 6 0.1
+14:46:42 TRANSITION unified_focus_20270101/ranking/distilled_48 start_stop 9 9 9 0.1
+14:46:44 TRANSITION unified_focus_20270101/ranking/distilled_48 variable_speed 12 12 12 0.1
+14:46:46 TRANSITION unified_focus_20270101/ranking/distilled_48 backward 15 15 15 0.1
+14:46:48 TRANSITION unified_focus_20270101/ranking/distilled_48 uphill 18 18 18 0.1
+14:46:50 TRANSITION unified_focus_20270101/ranking/distilled_48 downhill 21 21 21 0.1
+14:46:52 TRANSITION unified_focus_20270101/ranking/distilled_48 stair_descent 3 3 3 0.1
+14:46:54 TRANSITION unified_focus_20270101/ranking/distilled_48 rough_terrain 6 6 6 0.1
+14:46:56 TRANSITION unified_focus_20270101/ranking/distilled_48 start_stop 9 9 9 0.1
+14:46:58 TRANSITION unified_focus_20270101/ranking/distilled_48 variable_speed 12 12 12 0.1
+14:46:59 TRANSITION unified_focus_20270101/ranking/distilled_48 backward 15 15 15 0.1
+14:47:01 TRANSITION unified_focus_20270101/ranking/distilled_48 uphill 18 18 18 0.1
+14:47:03 TRANSITION unified_focus_20270101/ranking/distilled_48 downhill 21 21 21 0.1
+14:47:03 STABILITY unified_focus_20270101/ranking/distilled_48 {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+14:47:14 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.4080344920645742, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2176075610022303, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:47:25 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 7, 'improved': 7, 'active': 7, 'mean_effort_change_pct': -1.4951327579150424, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1558760623130153, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:47:40 WALK rough_terrain clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.737036184775348, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.3111463136371329, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:47:52 WALK rough_terrain delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.6707464795257199, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2847211086074144, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:48:05 WALK start_stop clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 7, 'improved': 6, 'active': 8, 'mean_effort_change_pct': -0.3296036323866658, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9615379237725601, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:48:18 WALK start_stop delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 7, 'improved': 3, 'active': 8, 'mean_effort_change_pct': 0.12168494312444905, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9078602035631461, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:48:29 WALK variable_speed clean {'trials': 8, 'zero_success': 6, 'assisted_success': 5, 'both_complete': 5, 'gait_ok': 5, 'improved': 5, 'active': 6, 'mean_effort_change_pct': -0.9607496053905628, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.096029116689823, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:48:41 WALK variable_speed delay {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.6805970818280124, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.073209991292583, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:48:50 WALK backward clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.1000955955252714, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9295299516788473, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:48:59 WALK backward delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.0427342473706072, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9024728346376885, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:49:14 WALK uphill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.2532854326815723, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2080292481191228, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:49:26 WALK uphill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.171801272365025, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1451659897353754, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:49:38 WALK downhill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.9123780482024793, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.5123891369109184, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:49:50 WALK downhill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.8636985010514173, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.501991190493063, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:49:50 UNIFIED RANK distilled_48 [1, 0, 1, 0, 6, 27, -1.6586, 100, 104, 14.504208]
+14:49:56 CASE unified_focus_20270101/ranking/joint_2 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:49:58 PASSIVE unified_focus_20270101/ranking/joint_2 12 12 0 0.0
+14:50:05 PASSIVE unified_focus_20270101/ranking/joint_2 24 12 12 0.0
+14:50:12 PASSIVE unified_focus_20270101/ranking/joint_2 36 12 24 0.0
+14:50:19 PASSIVE unified_focus_20270101/ranking/joint_2 48 12 36 0.0
+14:50:21 TRANSITION unified_focus_20270101/ranking/joint_2 stair_descent 3 3 3 0.1
+14:50:23 TRANSITION unified_focus_20270101/ranking/joint_2 rough_terrain 6 6 6 0.1
+14:50:25 TRANSITION unified_focus_20270101/ranking/joint_2 start_stop 9 9 9 0.1
+14:50:27 TRANSITION unified_focus_20270101/ranking/joint_2 variable_speed 12 12 12 0.1
+14:50:29 TRANSITION unified_focus_20270101/ranking/joint_2 backward 15 15 15 0.1
+14:50:31 TRANSITION unified_focus_20270101/ranking/joint_2 uphill 18 18 18 0.1
+14:50:33 TRANSITION unified_focus_20270101/ranking/joint_2 downhill 21 21 21 0.1
+14:50:35 TRANSITION unified_focus_20270101/ranking/joint_2 stair_descent 3 3 3 0.1
+14:50:37 TRANSITION unified_focus_20270101/ranking/joint_2 rough_terrain 6 6 6 0.1
+14:50:39 TRANSITION unified_focus_20270101/ranking/joint_2 start_stop 9 9 9 0.1
+14:50:41 TRANSITION unified_focus_20270101/ranking/joint_2 variable_speed 12 12 12 0.1
+14:50:43 TRANSITION unified_focus_20270101/ranking/joint_2 backward 15 15 15 0.1
+14:50:44 TRANSITION unified_focus_20270101/ranking/joint_2 uphill 18 18 18 0.1
+14:50:46 TRANSITION unified_focus_20270101/ranking/joint_2 downhill 21 21 21 0.1
+14:50:46 STABILITY unified_focus_20270101/ranking/joint_2 {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+14:50:57 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 5, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.5343061597910526, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.099728367389113, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:51:07 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 5, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.2389674887677455, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0824644379222241, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:51:22 WALK rough_terrain clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.6000715425198777, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2577568478699686, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:51:33 WALK rough_terrain delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.5588635473462966, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2317640065733775, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:51:46 WALK start_stop clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.1983930989607599, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.7799515537917658, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:51:59 WALK start_stop delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 3, 'active': 8, 'mean_effort_change_pct': 0.09938621780945789, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.6808679826923493, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:52:11 WALK variable_speed clean {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.5551768875866078, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.8679581254521666, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:52:22 WALK variable_speed delay {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.5273098336378309, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.8145453939219482, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:52:31 WALK backward clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.0944451664559058, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9894931202695647, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:52:40 WALK backward delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.209994119150131, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9727020397322017, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:52:54 WALK uphill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.3098509892861556, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2059096966616176, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:06 WALK uphill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.2014757699475838, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.105576185307626, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:18 WALK downhill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.9131707160792659, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.5623226952338045, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:29 WALK downhill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.8403627958312856, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.5277250065088979, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:29 UNIFIED RANK joint_2 [1, 0, 2, 1, 5, 22, -0.2598, 98, 104, 13.683002]
+14:53:35 CASE unified_focus_20270101/ranking/joint_4 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:53:36 PASSIVE unified_focus_20270101/ranking/joint_4 12 12 0 0.0
+14:53:43 PASSIVE unified_focus_20270101/ranking/joint_4 24 12 12 0.0
+14:53:50 PASSIVE unified_focus_20270101/ranking/joint_4 36 12 24 0.0
+14:53:57 PASSIVE unified_focus_20270101/ranking/joint_4 48 12 36 0.0
+14:53:59 TRANSITION unified_focus_20270101/ranking/joint_4 stair_descent 3 3 3 0.1
+14:54:01 TRANSITION unified_focus_20270101/ranking/joint_4 rough_terrain 6 6 6 0.1
+14:54:03 TRANSITION unified_focus_20270101/ranking/joint_4 start_stop 9 9 9 0.1
+14:54:05 TRANSITION unified_focus_20270101/ranking/joint_4 variable_speed 12 12 12 0.1
+14:54:07 TRANSITION unified_focus_20270101/ranking/joint_4 backward 15 15 15 0.1
+14:54:09 TRANSITION unified_focus_20270101/ranking/joint_4 uphill 18 18 18 0.1
+14:54:10 TRANSITION unified_focus_20270101/ranking/joint_4 downhill 21 21 21 0.1
+14:54:12 TRANSITION unified_focus_20270101/ranking/joint_4 stair_descent 3 3 3 0.1
+14:54:14 TRANSITION unified_focus_20270101/ranking/joint_4 rough_terrain 6 6 6 0.1
+14:54:16 TRANSITION unified_focus_20270101/ranking/joint_4 start_stop 9 9 9 0.1
+14:54:18 TRANSITION unified_focus_20270101/ranking/joint_4 variable_speed 12 12 12 0.1
+14:54:20 TRANSITION unified_focus_20270101/ranking/joint_4 backward 15 15 15 0.1
+14:54:22 TRANSITION unified_focus_20270101/ranking/joint_4 uphill 18 18 18 0.1
+14:54:24 TRANSITION unified_focus_20270101/ranking/joint_4 downhill 21 21 21 0.1
+14:54:24 STABILITY unified_focus_20270101/ranking/joint_4 {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+14:54:34 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 5, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.7493282883751358, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1791469189582608, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:54:45 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.7062560016322164, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1518858286365568, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:54:59 WALK rough_terrain clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.6715960368414358, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2923586814088024, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:11 WALK rough_terrain delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.6414211893744424, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2675965510653087, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:24 WALK start_stop clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 7, 'improved': 6, 'active': 8, 'mean_effort_change_pct': -0.38801902866728993, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9768572074143975, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:37 WALK start_stop delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 6, 'improved': 4, 'active': 8, 'mean_effort_change_pct': -0.0176538626254108, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9226688153991993, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:48 WALK variable_speed clean {'trials': 8, 'zero_success': 6, 'assisted_success': 5, 'both_complete': 5, 'gait_ok': 5, 'improved': 5, 'active': 6, 'mean_effort_change_pct': -1.0024033598666282, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0957930960503766, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:59 WALK variable_speed delay {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.8801295990671051, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.075957087327397, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:56:08 WALK backward clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.6264344452909714, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9838323764338178, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:56:17 WALK backward delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 5, 'improved': 4, 'active': 7, 'mean_effort_change_pct': -1.1314368699755772, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9616414439957879, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:56:31 WALK uphill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.2170099068125468, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.150576755141563, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:56:43 WALK uphill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.1346632541008344, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0785350251360724, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:56:55 WALK downhill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.9019974509577894, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.5389419095028587, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:06 WALK downhill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.8586451452316346, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.4997417563248088, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:06 UNIFIED RANK joint_4 [1, 0, 2, 1, 5, 23, -0.2682, 95, 104, 15.926994]
+14:57:06 PHASE full held-out and perturbation tests {}
+14:57:12 CASE unified_focus_20270101/final 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:57:13 PASSIVE unified_focus_20270101/final 12 12 0 0.0
+14:57:20 PASSIVE unified_focus_20270101/final 24 12 12 0.0
+14:57:27 PASSIVE unified_focus_20270101/final 36 12 24 0.0
+14:57:34 PASSIVE unified_focus_20270101/final 48 12 36 0.0
+14:57:41 PASSIVE unified_focus_20270101/final 60 12 48 0.0
+14:57:48 PASSIVE unified_focus_20270101/final 72 12 60 0.0
+14:57:56 PASSIVE unified_focus_20270101/final 84 12 72 0.0
+14:58:00 PASSIVE unified_focus_20270101/final 92 12 80 0.0
+14:58:02 TRANSITION unified_focus_20270101/final stair_descent 3 3 3 0.1
+14:58:04 TRANSITION unified_focus_20270101/final rough_terrain 6 6 6 0.1
+14:58:06 TRANSITION unified_focus_20270101/final start_stop 9 9 9 0.1
+14:58:09 TRANSITION unified_focus_20270101/final variable_speed 12 12 12 0.1
+14:58:11 TRANSITION unified_focus_20270101/final backward 15 15 15 0.1
+14:58:13 TRANSITION unified_focus_20270101/final uphill 18 18 18 0.1
+14:58:15 TRANSITION unified_focus_20270101/final downhill 21 21 21 0.1
+14:58:18 TRANSITION unified_focus_20270101/final stair_descent 3 3 3 0.1
+14:58:20 TRANSITION unified_focus_20270101/final rough_terrain 6 6 6 0.1
+14:58:22 TRANSITION unified_focus_20270101/final start_stop 9 9 9 0.1
+14:58:24 TRANSITION unified_focus_20270101/final variable_speed 12 12 12 0.1
+14:58:27 TRANSITION unified_focus_20270101/final backward 15 15 15 0.1
+14:58:29 TRANSITION unified_focus_20270101/final uphill 18 18 18 0.1
+14:58:31 TRANSITION unified_focus_20270101/final downhill 21 21 21 0.1
+14:58:31 STABILITY unified_focus_20270101/final {'passive': 92, 'n': 92, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}

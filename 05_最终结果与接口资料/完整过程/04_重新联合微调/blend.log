@@ -1,0 +1,84 @@
+14:50:54 BLEND blend_joint_4_0.22 2 0 0.2856
+14:50:58 BLEND blend_joint_4_0.40 2 0 0.2928
+14:51:03 BLEND blend_joint_4_0.60 2 1 0.2197
+14:51:07 BLEND blend_joint_4_0.82 2 1 0.199
+14:51:11 BLEND blend_joint_2_0.22 2 0 0.2407
+14:51:15 BLEND blend_joint_2_0.40 2 1 0.2096
+14:51:20 BLEND blend_joint_2_0.60 2 0 0.2474
+14:51:24 BLEND blend_joint_2_0.82 2 1 0.1608
+14:51:28 BLEND blend_distilled_16_0.22 2 0 0.31779999999999997
+14:51:32 BLEND blend_distilled_16_0.40 2 0 0.2992
+14:51:36 BLEND blend_distilled_16_0.60 2 0 0.2518
+14:51:41 BLEND blend_distilled_16_0.82 1 0 0.323
+14:51:46 CASE unified_focus_20270101/ranking/blend_joint_2_0.82 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:51:48 PASSIVE unified_focus_20270101/ranking/blend_joint_2_0.82 12 12 0 0.0
+14:51:55 PASSIVE unified_focus_20270101/ranking/blend_joint_2_0.82 24 12 12 0.0
+14:52:02 PASSIVE unified_focus_20270101/ranking/blend_joint_2_0.82 36 12 24 0.0
+14:52:09 PASSIVE unified_focus_20270101/ranking/blend_joint_2_0.82 48 12 36 0.0
+14:52:10 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 stair_descent 3 3 3 0.1
+14:52:12 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 rough_terrain 6 6 6 0.1
+14:52:14 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 start_stop 9 9 9 0.1
+14:52:16 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 variable_speed 12 12 12 0.1
+14:52:18 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 backward 15 15 15 0.1
+14:52:20 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 uphill 18 18 18 0.1
+14:52:22 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 downhill 21 21 21 0.1
+14:52:24 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 stair_descent 3 3 3 0.1
+14:52:26 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 rough_terrain 6 6 6 0.1
+14:52:27 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 start_stop 9 9 9 0.1
+14:52:29 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 variable_speed 12 12 12 0.1
+14:52:31 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 backward 15 15 15 0.1
+14:52:33 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 uphill 18 18 18 0.1
+14:52:35 TRANSITION unified_focus_20270101/ranking/blend_joint_2_0.82 downhill 21 21 21 0.1
+14:52:35 STABILITY unified_focus_20270101/ranking/blend_joint_2_0.82 {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+14:52:46 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.1292407175035197, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1200415973738282, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:52:56 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.2383936783696505, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0926716357841662, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:10 WALK rough_terrain clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.6086578289457254, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2617147362206516, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:22 WALK rough_terrain delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.5600162890954574, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2373148223666042, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:35 WALK start_stop clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 6, 'active': 8, 'mean_effort_change_pct': -0.24948724315405624, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.8034110487014887, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:48 WALK start_stop delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 6, 'improved': 5, 'active': 8, 'mean_effort_change_pct': 0.04619957030906341, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.7213073493652601, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:53:59 WALK variable_speed clean {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.6451751844496626, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9011821003252622, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:54:10 WALK variable_speed delay {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.5289456578539168, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.8667420874051732, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:54:19 WALK backward clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -0.9699346931545885, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9821772329696767, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:54:29 WALK backward delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.1350537883539156, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9598801708179697, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:54:43 WALK uphill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.2613173313816992, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2087334862303802, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:54:55 WALK uphill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.1903817025480863, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0905711657557946, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:07 WALK downhill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.9200225330508044, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.55293760514981, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:19 WALK downhill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.8600496333081992, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.521086180955919, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:55:19 UNIFIED RANK blend_joint_2_0.82 [1, 0, 2, 1, 6, 24, -0.217, 98, 104, 13.250477]
+14:55:19 BLEND VERIFIED blend_joint_2_0.82 [1, 0, 2, 1, 6, 24, -0.217, 98, 104, 13.250477]
+14:55:24 CASE unified_focus_20270101/ranking/blend_joint_4_0.82 9 {'extra_peak_rad': 0.0, 'extra_speed_rms': 0.0, 'torque_rms': 0.0, 'peak_torque': 0.0, 'net_work_j': 0.0, 'passed': True}
+14:55:26 PASSIVE unified_focus_20270101/ranking/blend_joint_4_0.82 12 12 0 0.0
+14:55:33 PASSIVE unified_focus_20270101/ranking/blend_joint_4_0.82 24 12 12 0.0
+14:55:40 PASSIVE unified_focus_20270101/ranking/blend_joint_4_0.82 36 12 24 0.0
+14:55:47 PASSIVE unified_focus_20270101/ranking/blend_joint_4_0.82 48 12 36 0.0
+14:55:49 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 stair_descent 3 3 3 0.1
+14:55:50 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 rough_terrain 6 6 6 0.1
+14:55:52 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 start_stop 9 9 9 0.1
+14:55:54 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 variable_speed 12 12 12 0.1
+14:55:56 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 backward 15 15 15 0.1
+14:55:58 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 uphill 18 18 18 0.1
+14:56:00 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 downhill 21 21 21 0.1
+14:56:02 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 stair_descent 3 3 3 0.1
+14:56:04 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 rough_terrain 6 6 6 0.1
+14:56:06 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 start_stop 9 9 9 0.1
+14:56:07 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 variable_speed 12 12 12 0.1
+14:56:09 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 backward 15 15 15 0.1
+14:56:11 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 uphill 18 18 18 0.1
+14:56:13 TRANSITION unified_focus_20270101/ranking/blend_joint_4_0.82 downhill 21 21 21 0.1
+14:56:13 STABILITY unified_focus_20270101/ranking/blend_joint_4_0.82 {'passive': 48, 'n': 48, 'switch': 21, 'coast': 21, 'settled': 42, 'latest': 0.1}
+14:56:24 WALK stair_descent clean {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.938149995322664, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2055465602638509, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:56:34 WALK stair_descent delay {'trials': 8, 'zero_success': 7, 'assisted_success': 8, 'both_complete': 7, 'gait_ok': 6, 'improved': 6, 'active': 7, 'mean_effort_change_pct': -1.4980091348177271, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1464092701794655, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:56:49 WALK rough_terrain clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.6936855527045505, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2962955696578338, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:00 WALK rough_terrain delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.6500737509329344, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.2717919602281609, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:13 WALK start_stop clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 6, 'active': 8, 'mean_effort_change_pct': -0.29436091104606543, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9714836894407968, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:26 WALK start_stop delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 6, 'improved': 5, 'active': 8, 'mean_effort_change_pct': -0.12470041571703838, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9344435853404273, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:38 WALK variable_speed clean {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -1.210595647961954, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1015032761681995, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:49 WALK variable_speed delay {'trials': 8, 'zero_success': 6, 'assisted_success': 6, 'both_complete': 6, 'gait_ok': 6, 'improved': 6, 'active': 6, 'mean_effort_change_pct': -0.8250338191527632, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.0779077744159025, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:57:58 WALK backward clean {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 7, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.9849915633031354, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9861491444590146, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:58:08 WALK backward delay {'trials': 8, 'zero_success': 7, 'assisted_success': 7, 'both_complete': 7, 'gait_ok': 6, 'improved': 5, 'active': 7, 'mean_effort_change_pct': -1.2253910492750362, 'deployable': False, 'std_success': True, 'torque_rms_mean': 0.9484121029594338, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:58:25 WALK uphill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.2215438784506274, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1468845001322037, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:58:38 WALK uphill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -1.1408622241591422, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.1016773554440955, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:58:51 WALK downhill clean {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.9283947769388595, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.539188162985531, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:59:03 WALK downhill delay {'trials': 8, 'zero_success': 8, 'assisted_success': 8, 'both_complete': 8, 'gait_ok': 8, 'improved': 8, 'active': 8, 'mean_effort_change_pct': -0.8635908922561414, 'deployable': False, 'std_success': True, 'torque_rms_mean': 1.5000286916185677, 'numerical_instability': 0, 'zero_numerical_instability': 0}
+14:59:03 UNIFIED RANK blend_joint_4_0.82 [1, 0, 2, 1, 6, 25, -0.2563, 99, 104, 16.599384]
+14:59:03 BLEND VERIFIED blend_joint_4_0.82 [1, 0, 2, 1, 6, 25, -0.2563, 99, 104, 16.599384]
